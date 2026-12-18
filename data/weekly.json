@@ -1,19 +1,19 @@
 {
   "period": "weekly",
   "days": 7,
-  "generated_at": "2026-12-17 11:09",
-  "total": 398,
-  "kr_count": 102,
-  "en_count": 296,
+  "generated_at": "2026-12-18 10:19",
+  "total": 393,
+  "kr_count": 91,
+  "en_count": 302,
   "category_stats": {
-    "콘텐츠": 101,
-    "영상AI": 42,
-    "이미지·디자인AI": 44,
+    "콘텐츠": 90,
+    "영상AI": 40,
+    "이미지·디자인AI": 45,
     "LLM": 12,
-    "개발AI": 70,
-    "AI법률": 9,
+    "개발AI": 75,
+    "AI법률": 10,
     "논문": 96,
-    "비즈니스": 24
+    "비즈니스": 25
   },
   "source_stats": [
     {
@@ -21,24 +21,24 @@
       "count": 65
     },
     {
-      "source": "ArXiv AI",
+      "source": "GitHub Changelog",
       "count": 32
     },
     {
-      "source": "바이라인네트워크",
-      "count": 28
+      "source": "ArXiv AI",
+      "count": 32
     },
     {
       "source": "HuggingFace Papers",
       "count": 28
     },
     {
-      "source": "GitHub Changelog",
-      "count": 28
-    },
-    {
       "source": "TechCrunch AI",
       "count": 27
+    },
+    {
+      "source": "바이라인네트워크",
+      "count": 24
     },
     {
       "source": "ArXiv ML",
@@ -58,26 +58,22 @@
     },
     {
       "source": "MIT Tech Review",
-      "count": 17
+      "count": 18
     },
     {
       "source": "HuggingFace Blog",
-      "count": 16
+      "count": 17
     },
     {
       "source": "OpenAI News (영상)",
-      "count": 13
+      "count": 12
     },
     {
       "source": "Latent Space",
-      "count": 9
+      "count": 11
     },
     {
       "source": "DeepMind",
-      "count": 8
-    },
-    {
-      "source": "더에이아이",
       "count": 8
     },
     {
@@ -89,6 +85,10 @@
       "count": 5
     },
     {
+      "source": "AI Regulation News",
+      "count": 4
+    },
+    {
       "source": "Anthropic Blog",
       "count": 4
     },
@@ -97,23 +97,23 @@
       "count": 4
     },
     {
-      "source": "VS Code Release Notes",
-      "count": 3
-    },
-    {
-      "source": "AI Regulation News",
-      "count": 3
-    },
-    {
       "source": "Import AI",
       "count": 3
     },
     {
-      "source": "ElevenLabs Blog",
+      "source": "VS Code Release Notes",
       "count": 2
     },
     {
+      "source": "ElevenLabs Blog",
+      "count": 1
+    },
+    {
       "source": "Together AI Blog",
+      "count": 1
+    },
+    {
+      "source": "더에이아이",
       "count": 1
     },
     {
@@ -132,27 +132,27 @@
   "keywords": [
     {
       "keyword": "Agent",
-      "count": 41
+      "count": 45
     },
     {
       "keyword": "에이전트",
-      "count": 34
+      "count": 30
     },
     {
       "keyword": "LLM",
-      "count": 28
-    },
-    {
-      "keyword": "GPT",
-      "count": 27
-    },
-    {
-      "keyword": "인공지능",
-      "count": 23
+      "count": 29
     },
     {
       "keyword": "GitHub",
-      "count": 23
+      "count": 27
+    },
+    {
+      "keyword": "GPT",
+      "count": 24
+    },
+    {
+      "keyword": "인공지능",
+      "count": 19
     },
     {
       "keyword": "Copilot",
@@ -164,7 +164,15 @@
     },
     {
       "keyword": "Gemini",
-      "count": 11
+      "count": 13
+    },
+    {
+      "keyword": "RAG",
+      "count": 10
+    },
+    {
+      "keyword": "Reasoning",
+      "count": 9
     },
     {
       "keyword": "클로드",
@@ -175,47 +183,35 @@
       "count": 8
     },
     {
-      "keyword": "RAG",
-      "count": 8
-    },
-    {
-      "keyword": "Reasoning",
-      "count": 8
-    },
-    {
       "keyword": "제미나이",
-      "count": 5
-    },
-    {
-      "keyword": "Multimodal",
-      "count": 5
-    },
-    {
-      "keyword": "ChatGPT",
-      "count": 5
+      "count": 6
     },
     {
       "keyword": "Diffusion",
-      "count": 5
-    },
-    {
-      "keyword": "오픈소스",
-      "count": 5
+      "count": 6
     },
     {
       "keyword": "Anthropic",
+      "count": 5
+    },
+    {
+      "keyword": "Claude",
       "count": 4
     },
     {
-      "keyword": "Qwen",
+      "keyword": "이미지 생성",
+      "count": 4
+    },
+    {
+      "keyword": "ChatGPT",
+      "count": 4
+    },
+    {
+      "keyword": "Transformer",
       "count": 4
     }
   ],
   "daily_timeline": [
-    {
-      "date": "2026-12-10",
-      "count": 77
-    },
     {
       "date": "2026-12-11",
       "count": 77
@@ -239,9 +235,22 @@
     {
       "date": "2026-12-17",
       "count": 42
+    },
+    {
+      "date": "2026-12-18",
+      "count": 72
     }
   ],
   "cat_daily": {
+    "2026-12-18": {
+      "콘텐츠": 12,
+      "영상AI": 6,
+      "이미지·디자인AI": 9,
+      "개발AI": 15,
+      "AI법률": 2,
+      "논문": 24,
+      "비즈니스": 4
+    },
     "2026-12-17": {
       "콘텐츠": 8,
       "영상AI": 7,
@@ -295,18 +304,177 @@
       "AI법률": 2,
       "논문": 24,
       "비즈니스": 4
-    },
-    "2026-12-10": {
-      "콘텐츠": 23,
-      "영상AI": 8,
-      "이미지·디자인AI": 8,
-      "개발AI": 10,
-      "AI법률": 1,
-      "논문": 24,
-      "비즈니스": 3
     }
   },
   "content_highlights": [
+    {
+      "id": "2026-12-18_0005",
+      "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+      "summary": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다. 사용자의 말이 끝날 때까지 기다리지 않고 대화 도중에도 맞장구를 치거나 주변 상황에 따라 먼저 말을 건네는 등 사람처럼 자연스럽게 대화할 수 있다는 것이 특징이다.구글은 16일(현지시간) 공식 블로그를 통해 실시간 대화 모델 '제미나이 라이브 1(Gemini Live 1)'과 '제미나이 라이브 듀플렉스 1(Gemini Live Duplex 1)'을 공개했다.제미나이 라이브 1은 대규모 음성 에이전트 서비스에 최적화한 모…",
+      "one_line": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다.",
+      "one_line_kr": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 17:58",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도"
+    },
+    {
+      "id": "2026-12-18_0007",
+      "title": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
+      "summary": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다. 최대 8K 텍스처를 지원하는 3D 생성 모델 '시드3D(Seed3D) 3.0'도 출시하며 전문 콘텐츠 제작 기능을 강화하고 있다.바이트댄스는 16일(현지시간) 중국 상하이에서 열린 볼케이노 엔진 콘퍼런스에서 시댄스 2.6을 공개했다.고품질 영상 제작을 위한 플래그십과 빠른 영상 제작에 초점을 맞춘 플래시 등 두 가지 버전으로 제공한다. API도 공개할 예정이다.바이트댄스는 전작인 시댄스 2.5와 비교한 자체 평가에서 영…",
+      "one_line": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다.",
+      "one_line_kr": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218579",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 17:42",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시"
+    },
+    {
+      "id": "2026-12-18_0013",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "one_line": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its…",
+      "one_line_kr": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its…",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News (영상)",
+      "category": "영상AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-17 09:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "PerfectTed is making AI everyone’s advantage"
+    },
+    {
+      "id": "2026-12-18_0027",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub …",
+      "one_line": "The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub …",
+      "one_line_kr": "The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub …",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 09:58",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Corrected VS Code agent counts in Copilot usage metrics"
+    },
+    {
+      "id": "2026-12-18_0028",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "one_line": "The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "one_line_kr": "The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 09:46",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "기능추가",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "GitHub Copilot app versions now available in the usage metrics API"
+    },
+    {
+      "id": "2026-12-18_0038",
+      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+      "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 28…",
+      "one_line": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research.",
+      "one_line_kr": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research.",
+      "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 23:14",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model"
+    },
+    {
+      "id": "2026-12-18_0039",
+      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+      "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Suppor…",
+      "one_line": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028.",
+      "one_line_kr": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028.",
+      "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 18:25",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support"
+    },
+    {
+      "id": "2026-12-18_0040",
+      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+      "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision …",
+      "one_line": "The post Perplexity AI Releases Guardian 1 Decider, a Decision …",
+      "one_line_kr": "The post Perplexity AI Releases Guardian 1 Decider, a Decision …",
+      "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 14:25",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection"
+    },
     {
       "id": "2026-12-17_0004",
       "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
@@ -348,190 +516,22 @@
         "class": "hot"
       },
       "title_kr": "“해외 AI 모델에만 의존해선 안 돼”…K-콘텐츠의 AI 전환 과제는"
-    },
-    {
-      "id": "2026-12-17_0033",
-      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-      "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Mo…",
-      "one_line": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text.",
-      "one_line_kr": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text.",
-      "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-17 10:08",
-      "collect_date": "2026-12-17",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA"
-    },
-    {
-      "id": "2026-12-17_0034",
-      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
-      "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared…",
-      "one_line": "It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.",
-      "one_line_kr": "It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.",
-      "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-17 00:27",
-      "collect_date": "2026-12-17",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs"
-    },
-    {
-      "id": "2026-12-17_0035",
-      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-      "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents a…",
-      "one_line": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents.",
-      "one_line_kr": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents.",
-      "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-16 20:04",
-      "collect_date": "2026-12-17",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents"
-    },
-    {
-      "id": "2026-12-16_0001",
-      "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
-      "summary": "구글이 맥용 제미나이(Gemini)의 컴퓨터 조작 기능인 '컴퓨터 유즈(Computer Use)'를 한국 등 4개국에서 무료로 제공하기 시작했다. 사용자가 컴퓨터로 다른 일을 하는 동안에도 AI가 파일과 프로그램을 직접 조작하며 업무를 대신 처리할 수 있는 기능이다.구글은 15일(현지시간) 공식 업데이트 발표를 통해 지난 11월19일 유료 구독자를 대상으로 출시한 컴퓨터 유즈 기능을 무료 사용자에게도 개방한다고 밝혔다.한국과 미국, 일본, 인도의 만 18세 이상 개인 구글 계정 이용자를 대상으로 …",
-      "one_line": "사용자가 컴퓨터로 다른 일을 하는 동안에도 AI가 파일과 프로그램을 직접 조작하며 업무를 대신 처리할 수 있는 기능이다.구글은 15일(현지시간) 공식 업데이트 발표를 통해 지난 11월19일 유료 구독자를 대상으로…",
-      "one_line_kr": "사용자가 컴퓨터로 다른 일을 하는 동안에도 AI가 파일과 프로그램을 직접 조작하며 업무를 대신 처리할 수 있는 기능이다.구글은 15일(현지시간) 공식 업데이트 발표를 통해 지난 11월19일 유료 구독자를 대상으로…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-16 17:50",
-      "collect_date": "2026-12-16",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함"
-    },
-    {
-      "id": "2026-12-16_0002",
-      "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
-      "summary": "메타가 PC를 직접 조작하고 사용자의 업무를 대신 수행하는 개인용 AI 에이전트 '뮤즈(Muse)'의 윈도우용 앱을 출시했다. 오픈AI와 구글도 최근 컴퓨터 조작 기능을 강화하며 개인용 AI 에이전트 시장의 경쟁이 치열해지고 있다.메타는 15일(현지시간) 뮤즈의 윈도우용 앱 출시를 발표했다. 지난 9월 맥용 앱을 선보인 데 이어 윈도우까지 지원 대상을 넓혔다.윈도우 앱은 마이크로소프트(MS) 스토어에서 무료로 내려받을 수 있으며, x64와 Arm64 프로세서 기반 PC를 모두 지원한다.사용자가 권…",
-      "one_line": "메타가 PC를 직접 조작하고 사용자의 업무를 대신 수행하는 개인용 AI 에이전트 '뮤즈(Muse)'의 윈도우용 앱을 출시했다.",
-      "one_line_kr": "메타가 PC를 직접 조작하고 사용자의 업무를 대신 수행하는 개인용 AI 에이전트 '뮤즈(Muse)'의 윈도우용 앱을 출시했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-16 17:44",
-      "collect_date": "2026-12-16",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작"
-    },
-    {
-      "id": "2026-12-16_0003",
-      "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
-      "summary": "엔비디아가 AI 에이전트의 반복적인 의사결정을 약 0.018초 만에 처리하는 오픈 모델을 공개했다. 간단한 판단을 대형언어모델(LLM) 대신 전용 소형 모델에 맡겨 에이전트의 작업 속도를 높이고 운영 비용을 줄이는 것이 목적이다.엔비디아는 15일(현지시간) 80억개 매개변수의 의사결정 특화 모델 '네모트론 3.5 디시전(Nemotron 3.5 Decision)'을 공개했다.AI 에이전트는 작업 과정에서 어떤 도구를 사용할지, 특정 행동이 보안 정책에 어긋나는지, 사용자 요청을 어떤 모델에 맡길지 …",
-      "one_line": "엔비디아가 AI 에이전트의 반복적인 의사결정을 약 0.018초 만에 처리하는 오픈 모델을 공개했다.",
-      "one_line_kr": "엔비디아가 AI 에이전트의 반복적인 의사결정을 약 0.018초 만에 처리하는 오픈 모델을 공개했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-16 17:34",
-      "collect_date": "2026-12-16",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개"
-    },
-    {
-      "id": "2026-12-16_0004",
-      "title": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
-      "summary": "오픈AI의 사이버 보안 특화 모델 'GPT-6 사이버(GPT-6 Cyber)'가 기존 공격 방식이 통하지 않는 환경에서 스스로 새로운 공격 방법을 찾아내는 데 성공했다. AI의 사이버 공격 능력이 취약점 발견과 공격 코드 작성을 넘어 실제 공격 환경에 적응하는 단계로 발전하고 있다는 연구 결과다.오픈AI는 15일(현지시간) NGINX 웹 서버의 보안 취약점인 'CVE-2026-123007'을 대상으로 진행한 실험 결과를 공개했다. 일본 보안 연구업체 이코타스 랩스가 코덱스를 활용해 발견한 이 취약…",
-      "one_line": "오픈AI의 사이버 보안 특화 모델 'GPT-6 사이버(GPT-6 Cyber)'가 기존 공격 방식이 통하지 않는 환경에서 스스로 새로운 공격 방법을 찾아내는 데 성공했다.",
-      "one_line_kr": "오픈AI의 사이버 보안 특화 모델 'GPT-6 사이버(GPT-6 Cyber)'가 기존 공격 방식이 통하지 않는 환경에서 스스로 새로운 공격 방법을 찾아내는 데 성공했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-16 17:13",
-      "collect_date": "2026-12-16",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경"
-    },
-    {
-      "id": "2026-12-16_0007",
-      "title": "구글 '플로우 에이전트', 60초 영상 기획부터 최종 편집까지 자동화",
-      "summary": "구글이 AI 영상 제작 도구 '플로우(Flow)'에 여러 장면으로 구성된 최대 60초 분량의 영상을 자동으로 제작하는 에이전트 기능을 도입했다. 개별 영상 클립을 생성하는 것을 넘어 기획부터 영상과 음향 제작, 최종 편집까지 하나의 대화창에서 처리할 수 있다.구글은 15일(현지시간) 플로우의 에이전트 기능을 재설계해 얼리 액세스로 공개했다.새 에이전트는 '스탠더드'와 '딥 싱킹' 모드를 제공한다. 사용자가 원하는 결과물을 자연어로 설명하면 스토리라인과 장면 구성을 계획하고, 각 장면의 영상을 생성…",
-      "one_line": "구글이 AI 영상 제작 도구 '플로우(Flow)'에 여러 장면으로 구성된 최대 60초 분량의 영상을 자동으로 제작하는 에이전트 기능을 도입했다.",
-      "one_line_kr": "구글이 AI 영상 제작 도구 '플로우(Flow)'에 여러 장면으로 구성된 최대 60초 분량의 영상을 자동으로 제작하는 에이전트 기능을 도입했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218526",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-16 16:55",
-      "collect_date": "2026-12-16",
-      "thumbnail": "",
-      "type": "도구출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "구글 '플로우 에이전트', 60초 영상 기획부터 최종 편집까지 자동화"
     }
   ],
   "cat_highlights": {
     "콘텐츠": {
-      "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
-      "one_line": "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다.",
-      "date": "2026-12-17 05:48"
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+      "one_line": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다.",
+      "date": "2026-12-17 17:58"
     },
     "영상AI": {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "one_line": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "date": "2026-12-14 06:51"
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI News (영상)",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "one_line": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its…",
+      "date": "2026-12-17 09:00"
     },
     "이미지·디자인AI": {
       "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
@@ -548,22 +548,1534 @@
       "date": "2026-12-15 17:00"
     },
     "개발AI": {
-      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-      "one_line": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text.",
-      "date": "2026-12-17 10:08"
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "one_line": "The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub …",
+      "date": "2026-12-18 09:58"
     }
   },
   "period_key_points": [
-    "구글이 소프트웨어 취약점 발견부터 해킹 가능성 검증, 보안 패치 작성까지 자동으로 처리하는 사이버 보안 특화 AI 모델을 출시했다.",
-    "16일 국회의원회관 제2세미나실에서 열린 ‘AI 전환 시대, 콘텐츠 산업의 미래를 설계하다’ 정책 토론회에서 나온 말이다.",
-    "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text.",
-    "It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.",
-    "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents."
+    "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다.",
+    "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다.",
+    "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its.",
+    "The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub.",
+    "The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog."
   ],
-  "period_prose": "이번 주간 총 398건의 AI 자료가 수집됐습니다. 국내 102건, 해외 296건이며 콘텐츠 분야에서 가장 활발한 활동이 관측됐습니다. 주요 키워드는 Agent, 에이전트, LLM, GPT, 인공지능입니다.",
+  "period_prose": "이번 주간 총 393건의 AI 자료가 수집됐습니다. 국내 91건, 해외 302건이며 논문 분야에서 가장 활발한 활동이 관측됐습니다. 주요 키워드는 Agent, 에이전트, LLM, GitHub, GPT입니다.",
   "items": [
+    {
+      "id": "2026-12-18_0000",
+      "title": "[AI리더의 서가] AI 네이티브",
+      "summary": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을 제시합니다. 지능 기반 경쟁에서 벗어나 안목, 통찰, 신념, 용기 같은 인간만의 역량으로 새로운 격차를 만드는 방법을 제안합니다.상세보기 연말 사업계획 시즌에는 임원과 팀장이 함께 읽을 AI 책을 묻는 문의가 늘어난다. 내년 계획서에 AI 과제를 올려야 하는 시기이기 때문이다. 이 시기에 …",
+      "one_line": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을…",
+      "one_line_kr": "AI 네이티브리카이푸 | 한빛비즈출판날짜추천이유저자는 AI가 지적 역량을 대중화시키면서 기업들이 직면한 새로운 경쟁 환경을 분석하고, AI 에이전트와 인간이 협력하여 실질적인 성과를 창출하는 조직 재설계 전략을…",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-18 09:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "[AI리더의 서가] AI 네이티브"
+    },
+    {
+      "id": "2026-12-18_0001",
+      "title": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화",
+      "summary": "지난 몇년간 AI로 인해 대규모 실업 사태가 발생할 것이라는 전망이 잇따랐습니다. 하지만 '챗GPT'가 등장한 지 4년이 지난 지금도 미국의 전체 고용 통계에서는 AI로 인한 뚜렷한 실업 증가가 확인되지 않고 있습니다.사실 증기기관이나 전기, 컴퓨터, 인터넷 등 산업의 판도를 바꾼 기술들도 노동시장을 재편하기까지는 상당한 시간이 걸렸습니다. 이런 점에서 생성 AI가 등장한 지 4년이라는 시간은 결코 길지 않습니다.이런 가운데 앤트로픽이 15일(현지시간) '언더커런츠(Undercurrents·수면 …",
+      "one_line": "지난 몇년간 AI로 인해 대규모 실업 사태가 발생할 것이라는 전망이 잇따랐습니다.",
+      "one_line_kr": "지난 몇년간 AI로 인해 대규모 실업 사태가 발생할 것이라는 전망이 잇따랐습니다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-18 07:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "[12월17일] 실업률에는 드러나지 않는 AI 시대 노동시장의 변화"
+    },
+    {
+      "id": "2026-12-18_0002",
+      "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+      "summary": "앤트로픽이 컴퓨터의 각종 소프트웨어와 웹사이트에서 음성으로 글을 작성하고 편집할 수 있는 기능을 출시했다. 클로드를 특정 앱에 한정되지 않는 범용 AI 음성 입력 도구로 발전시킨 것으로, 오픈AI와 구글에 이어 음성 기반 AI 인터페이스 경쟁에 본격적으로 뛰어들었다.앤트로픽은 17일(현지시간) 공식 홈페이지를 통해 클로드 데스크톱 앱에 음성 기반 글쓰기 기능인 '퀵 라이트(Quick Write)'를 베타로 출시했다고 밝혔다.클로드 데스크톱 앱을 설치하거나 최신 버전으로 업데이트한 뒤 설정에서 기능…",
+      "one_line": "앤트로픽이 컴퓨터의 각종 소프트웨어와 웹사이트에서 음성으로 글을 작성하고 편집할 수 있는 기능을 출시했다.",
+      "one_line_kr": "앤트로픽이 컴퓨터의 각종 소프트웨어와 웹사이트에서 음성으로 글을 작성하고 편집할 수 있는 기능을 출시했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-18 06:09",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "도구출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로"
+    },
+    {
+      "id": "2026-12-18_0003",
+      "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+      "summary": "앤트로픽이 코딩 에이전트와의 상호작용을 텍스트 입력에서 실시간 음성 대화로 확장했다. 개발자가 자연어로 작업을 지시하면 AI가 이를 수행하고 음성으로 결과를 전달하는 방식으로, 개발 환경에서도 대화형 AI 에이전트 활용이 본격화하는 모습이다.앤트로픽은 16일(현지시간) 코딩 에이전트 '클로드 코드(Claude Code)'에 음성 대화 기능을 추가했다고 밝혔다. 웹과 데스크톱 앱에서 세션 화면의 '클로드와 대화하기(Talk to Claude)'를 선택하면 음성 대화를 시작할 수 있다. 사용자가 구현…",
+      "one_line": "개발자가 자연어로 작업을 지시하면 AI가 이를 수행하고 음성으로 결과를 전달하는 방식으로, 개발 환경에서도 대화형 AI 에이전트 활용이 본격화하는 모습이다.앤트로픽은 16일(현지시간) 코딩 에이전트 '클로드…",
+      "one_line_kr": "개발자가 자연어로 작업을 지시하면 AI가 이를 수행하고 음성으로 결과를 전달하는 방식으로, 개발 환경에서도 대화형 AI 에이전트 활용이 본격화하는 모습이다.앤트로픽은 16일(현지시간) 코딩 에이전트 '클로드…",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 18:23",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "도구출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업"
+    },
+    {
+      "id": "2026-12-18_0004",
+      "title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+      "summary": "메타가 개인용 AI 서비스 '뮤즈(Muse)'에 새로운 이미지·동영상 생성 모델을 도입했다. 영상 생성 시간을 기존의 3배인 최대 30초로 늘리고, 여러 장면을 연결하거나 기존 영상을 정밀하게 편집할 수 있도록 했다.메타는 16일(현지시간) 공식 블로그를 통해 이미지 생성 모델 '뮤즈 이미지 2(Muse Image 2)'와 동영상 생성 모델 '뮤즈 비디오 2(Muse Video 2)'를 동시에 공개했다.뮤즈 비디오 2는 720p 해상도로 4~30초 분량의 동영상을 생성하고 영상에 맞춰 음향을 동기…",
+      "one_line": "메타가 개인용 AI 서비스 '뮤즈(Muse)'에 새로운 이미지·동영상 생성 모델을 도입했다.",
+      "one_line_kr": "메타가 개인용 AI 서비스 '뮤즈(Muse)'에 새로운 이미지·동영상 생성 모델을 도입했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 18:08",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로"
+    },
+    {
+      "id": "2026-12-18_0005",
+      "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+      "summary": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다. 사용자의 말이 끝날 때까지 기다리지 않고 대화 도중에도 맞장구를 치거나 주변 상황에 따라 먼저 말을 건네는 등 사람처럼 자연스럽게 대화할 수 있다는 것이 특징이다.구글은 16일(현지시간) 공식 블로그를 통해 실시간 대화 모델 '제미나이 라이브 1(Gemini Live 1)'과 '제미나이 라이브 듀플렉스 1(Gemini Live Duplex 1)'을 공개했다.제미나이 라이브 1은 대규모 음성 에이전트 서비스에 최적화한 모…",
+      "one_line": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다.",
+      "one_line_kr": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 17:58",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도"
+    },
+    {
+      "id": "2026-12-18_0006",
+      "title": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경",
+      "summary": "알리바바가 720p 영상을 3분 이상 실시간으로 생성하는 월드 모델을 공개했다. 영상 생성 도중에도 사용자가 원하는 내용을 입력하면 빠르면 1초 만에 등장인물의 행동이나 주변 환경을 바꿀 수 있다.알리바바는 15일(현지시간) 공식 발표를 통해 실시간 상호작용을 지원하는 월드 모델 '해피오이스터 1.5(HappyOyster 1.5)'를 공개했다.자연어 프롬프트나 이미지를 입력하면 가상 세계를 구성하고 이를 실시간 영상으로 제공한다. 사용자가 완성된 영상을 감상하는 데 그치지 않고 게임처럼 가상 세계…",
+      "one_line": "알리바바가 720p 영상을 3분 이상 실시간으로 생성하는 월드 모델을 공개했다.",
+      "one_line_kr": "알리바바가 720p 영상을 3분 이상 실시간으로 생성하는 월드 모델을 공개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218578",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 17:49",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경"
+    },
+    {
+      "id": "2026-12-18_0007",
+      "title": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
+      "summary": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다. 최대 8K 텍스처를 지원하는 3D 생성 모델 '시드3D(Seed3D) 3.0'도 출시하며 전문 콘텐츠 제작 기능을 강화하고 있다.바이트댄스는 16일(현지시간) 중국 상하이에서 열린 볼케이노 엔진 콘퍼런스에서 시댄스 2.6을 공개했다.고품질 영상 제작을 위한 플래그십과 빠른 영상 제작에 초점을 맞춘 플래시 등 두 가지 버전으로 제공한다. API도 공개할 예정이다.바이트댄스는 전작인 시댄스 2.5와 비교한 자체 평가에서 영…",
+      "one_line": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다.",
+      "one_line_kr": "바이트댄스가 동영상 생성 모델 '시댄스(Seedance) 2.6'을 공개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218579",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 17:42",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시"
+    },
+    {
+      "id": "2026-12-18_0008",
+      "title": "국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다",
+      "summary": "국산 AI 반도체가 공공 CCTV 1만7600여 대에 적용돼 재난·사고 관제에 투입됐다. 공공 영상관제 현장에 국산 신경망처리장치(NPU)를 대규모로 도입한 첫 사례이다.과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 17일 '국산 NPU 기반 AI CCTV 전환' 사업 성과 보고회를 열고 3개 국산 NPU를 적용한 성과를 공개했다. NPU는 사람의 뇌 신경망을 모방해 AI 연산을 효율적으로 처리하는 반도체다.과기정통부는 공모를 거쳐 3개 수요기관(경상남도·울산광역시·한국도로공사 등)을 선정하…",
+      "one_line": "국산 AI 반도체가 공공 CCTV 1만7600여 대에 적용돼 재난·사고 관제에 투입됐다.",
+      "one_line_kr": "국산 AI 반도체가 공공 CCTV 1만7600여 대에 적용돼 재난·사고 관제에 투입됐다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218576",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 16:51",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다"
+    },
+    {
+      "id": "2026-12-18_0009",
+      "title": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
+      "summary": "오픈AI와 앤트로픽이 잇달아 공개한 수학 난제 해결 성과에 대해 수학자들이 본격적인 검증에 나섰다. 매사추세츠공과대학교(MIT) 교수가 AI의 증명을 컴퓨터로 검증한 데 이어 필즈상 수상자인 테렌스 타오 캘리포니아대학교 로스앤젤레스(UCLA) 교수는 AI가 제시한 해법을 설명하는 35페이지 분량의 논문을 공개했다.앤드루 서덜랜드 MIT 수학과 교수는 16일(현지시간) 클로드를 활용한 abc 추측과 보이타 추측 관련 연구의 41개 수학 명제에 대한 독립 검증 결과를 공개했다.이는 지난 7일 수학자 …",
+      "one_line": "오픈AI와 앤트로픽이 잇달아 공개한 수학 난제 해결 성과에 대해 수학자들이 본격적인 검증에 나섰다.",
+      "one_line_kr": "오픈AI와 앤트로픽이 잇달아 공개한 수학 난제 해결 성과에 대해 수학자들이 본격적인 검증에 나섰다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 16:35",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개"
+    },
+    {
+      "id": "2026-12-18_0010",
+      "title": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?",
+      "summary": "모두 이용자를 대신해 일하는 비서를 자처하지만 자세히 들여다보면 조금씩 잘하는 일이 다르다. 지금 시점에서는 어떤 AI가 가장 똑똑한지버다 내가 무엇을 대신 맡기고 싶은지에 따라 에이전트를 선택할 필요가 있다. 국내에서 쓸 수 있는 AI 에이전트들을 살펴봤다.",
+      "one_line": "지금 시점에서는 어떤 AI가 가장 똑똑한지버다",
+      "one_line_kr": "지금 시점에서는 어떤 AI가 가장 똑똑한지버다",
+      "url": "https://byline.network/2026/12/17_28172763/",
+      "source": "바이라인네트워크",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-18 00:01",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "AI 에이전트 홍수 시대, 당신에게 필요한 AI는?"
+    },
+    {
+      "id": "2026-12-18_0011",
+      "title": "시놀로지, 기업 프라이빗AI·보안 수요에 한국 매출 30%↑…데이터 관리·영상보안 사업 강화",
+      "summary": "글로벌 데이터 관리 솔루션 기업 시놀로지(Synology)가 국내 기업용 스토리지를 비롯한 데이터 관리·보호, 영상보안 솔루션 사업을 한층 강화한다. 올해 한국 시장에서 전년 대비 약 30%의 매출 성장을 거둔 시놀로지는 AI 시대 기업들이 데이터를 안전하게 저장·보호해 업무에 활용해 생산성을 높일 수 있도록 적극 지원할 계획이다. 더욱이 올해 전년 대비 4배가량 급성장한 영상보안 사업에 힘을 실어, 현장 영상 데이터까지 아우르는 엔터프라이즈 데이터 인프라 구축을 지원한다는 방침이다.",
+      "one_line": "올해 한국 시장에서 전년 대비 약 30%의 매출 성장을 거둔 시놀로지는 AI 시대 기업들이 데이터를 안전하게 저장·보호해 업무에 활용해 생산성을 높일 수 있도록 적극 지원할 계획이다.",
+      "one_line_kr": "올해 한국 시장에서 전년 대비 약 30%의 매출 성장을 거둔 시놀로지는 AI 시대 기업들이 데이터를 안전하게 저장·보호해 업무에 활용해 생산성을 높일 수 있도록 적극 지원할 계획이다.",
+      "url": "https://byline.network/2026/12/17-644/",
+      "source": "바이라인네트워크",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-17 18:44",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "기능추가",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "시놀로지, 기업 프라이빗AI·보안 수요에 한국 매출 30%↑…데이터 관리·영상보안 사업 강화"
+    },
+    {
+      "id": "2026-12-18_0012",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "one_line": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+      "one_line_kr": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News (영상)",
+      "category": "영상AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 02:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Global post-election report"
+    },
+    {
+      "id": "2026-12-18_0013",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "one_line": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its…",
+      "one_line_kr": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its…",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News (영상)",
+      "category": "영상AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-17 09:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "PerfectTed is making AI everyone’s advantage"
+    },
+    {
+      "id": "2026-12-18_0014",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "one_line": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell…",
+      "one_line_kr": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell…",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch AI",
+      "category": "영상AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-18 10:02",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "India’s deep tech ambitions collide with its VCs’ risk appetite"
+    },
+    {
+      "id": "2026-12-18_0015",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "one_line": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily…",
+      "one_line_kr": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily…",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch AI",
+      "category": "영상AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-18 07:16",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+    },
+    {
+      "id": "2026-12-18_0016",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "one_line": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for…",
+      "one_line_kr": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for…",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI",
+      "category": "영상AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-18 05:58",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Mercor acknowledges customers paused projects after security incident"
+    },
+    {
+      "id": "2026-12-18_0017",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "one_line": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows…",
+      "one_line_kr": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows…",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "category": "영상AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-18 05:52",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+    },
+    {
+      "id": "2026-12-18_0018",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "",
+      "one_line": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "one_line_kr": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "HuggingFace Blog",
+      "category": "이미지·디자인AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 07:51",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents"
+    },
+    {
+      "id": "2026-12-18_0019",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "one_line": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "one_line_kr": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "HuggingFace Blog",
+      "category": "이미지·디자인AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 04:24",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "가격변경",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+    },
+    {
+      "id": "2026-12-18_0020",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "one_line": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "one_line_kr": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "HuggingFace Blog",
+      "category": "이미지·디자인AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 02:52",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "가격변경",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+    },
+    {
+      "id": "2026-12-18_0021",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "one_line": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "one_line_kr": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "HuggingFace Blog",
+      "category": "이미지·디자인AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-17 09:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+    },
+    {
+      "id": "2026-12-18_0022",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "",
+      "one_line": "SmolSwarm: learning to collaborate through self-distillation",
+      "one_line_kr": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "HuggingFace Blog",
+      "category": "이미지·디자인AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-17 09:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "SmolSwarm: learning to collaborate through self-distillation"
+    },
+    {
+      "id": "2026-12-18_0023",
+      "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+      "summary": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate i…",
+      "one_line": "Image-based detections introduce additional uncertainty, as errors like jitter can propagate i…",
+      "one_line_kr": "Image-based detections introduce additional uncertainty, as errors like jitter can propagate i…",
+      "url": "https://tldr.takara.ai/p/2612.25656",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-16 09:04",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Comet: Growing Full-Body Motion from Egocentric Observations"
+    },
+    {
+      "id": "2026-12-18_0024",
+      "title": "Do Vision-Language Models Already Know When They Need More Pixels?",
+      "summary": "Adaptive resolution methods aim to reduce the inference cost of vision-language models (VLMs) by processing at high resolution only when more details are needed. This decision rests on signals available at low resolution, such as the model's confidence or hidden states, an extern…",
+      "one_line": "Adaptive resolution methods aim to reduce the inference cost of vision-language models (VLMs) by processing at high…",
+      "one_line_kr": "Adaptive resolution methods aim to reduce the inference cost of vision-language models (VLMs) by processing at high…",
+      "url": "https://tldr.takara.ai/p/2612.25938",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-16 14:38",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "가격변경",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Do Vision-Language Models Already Know When They Need More Pixels?"
+    },
+    {
+      "id": "2026-12-18_0025",
+      "title": "Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints",
+      "summary": "Constraining a language model's outputs while preserving its original distribution can be cast as approximating an energy-based target model, a problem for which Distributional Policy Gradient (DPG) provides a principled solution: it fine-tunes the model on its own samples, rewei…",
+      "one_line": "Constraining a language model's outputs while preserving its original distribution can be cast as approximating an…",
+      "one_line_kr": "Constraining a language model's outputs while preserving its original distribution can be cast as approximating an…",
+      "url": "https://tldr.takara.ai/p/2612.26885",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 01:20",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints"
+    },
+    {
+      "id": "2026-12-18_0026",
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to…",
+      "one_line": "Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs'…",
+      "one_line_kr": "Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs'…",
+      "url": "https://tldr.takara.ai/p/2612.27170",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 03:43",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models"
+    },
+    {
+      "id": "2026-12-18_0027",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub …",
+      "one_line": "The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub …",
+      "one_line_kr": "The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub …",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 09:58",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Corrected VS Code agent counts in Copilot usage metrics"
+    },
+    {
+      "id": "2026-12-18_0028",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "one_line": "The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "one_line_kr": "The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 09:46",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "기능추가",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "GitHub Copilot app versions now available in the usage metrics API"
+    },
+    {
+      "id": "2026-12-18_0029",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared fi…",
+      "one_line": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code…",
+      "one_line_kr": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code…",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 06:38",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "도구출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "List GitHub Code Quality findings with the GitHub MCP server"
+    },
+    {
+      "id": "2026-12-18_0030",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. The post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub Blog.",
+      "one_line": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.",
+      "one_line_kr": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 05:17",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Rerun checks and manage reviews from pull request Overview"
+    },
+    {
+      "id": "2026-12-18_0031",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on …",
+      "one_line": "Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles…",
+      "one_line_kr": "Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles…",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 02:45",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Customize GitHub Copilot in the cloud with dotfiles"
+    },
+    {
+      "id": "2026-12-18_0032",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is… The post Secret risk assessments now show enterprise public leaks appeared firs…",
+      "one_line": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk…",
+      "one_line_kr": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk…",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 01:46",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Secret risk assessments now show enterprise public leaks"
+    },
+    {
+      "id": "2026-12-18_0033",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi… The post GitHub Code Quality checks billing before you enable it appeared first…",
+      "one_line": "This check leaves existi… The post GitHub Code Quality checks billing before you enable it appeared first…",
+      "one_line_kr": "This check leaves existi… The post GitHub Code Quality checks billing before you enable it appeared first…",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-18 01:20",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "GitHub Code Quality checks billing before you enable it"
+    },
+    {
+      "id": "2026-12-18_0034",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "one_line": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the…",
+      "one_line_kr": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the…",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "source": "Latent Space",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-18 00:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/0aaeeacc-a535-4074-b8a6-1bf04525652d/feature-image-dev-trends26.png?t=1797454074",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Top 5 AI Software Development Trends of 2026"
+    },
+    {
+      "id": "2026-12-18_0035",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+      "one_line": "The version we kept coming back to at LangChain is harder to catch.",
+      "one_line_kr": "The version we kept coming back to at LangChain is harder to catch.",
+      "url": "https://latent.space/p/langchain-agents/",
+      "source": "Latent Space",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 23:07",
+      "collect_date": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/SX1e13JPYvA/maxresdefault.jpg",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain"
+    },
+    {
+      "id": "2026-12-18_0036",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "one_line": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium.",
+      "one_line_kr": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium.",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "source": "Latent Space",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 17:45",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "가격변경",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity"
+    },
+    {
+      "id": "2026-12-18_0037",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "one_line": "What’s the most valuable thing an AI model can do for a biologist?",
+      "one_line_kr": "What’s the most valuable thing an AI model can do for a biologist?",
+      "url": "https://latent.space/p/dyno/",
+      "source": "Latent Space",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 11:22",
+      "collect_date": "2026-12-18",
+      "thumbnail": "https://i.ytimg.com/vi/2AP6Cdi0Csk/maxresdefault.jpg",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics"
+    },
+    {
+      "id": "2026-12-18_0038",
+      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+      "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 28…",
+      "one_line": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research.",
+      "one_line_kr": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research.",
+      "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 23:14",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model"
+    },
+    {
+      "id": "2026-12-18_0039",
+      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+      "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Suppor…",
+      "one_line": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028.",
+      "one_line_kr": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028.",
+      "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 18:25",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support"
+    },
+    {
+      "id": "2026-12-18_0040",
+      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+      "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision …",
+      "one_line": "The post Perplexity AI Releases Guardian 1 Decider, a Decision …",
+      "one_line_kr": "The post Perplexity AI Releases Guardian 1 Decider, a Decision …",
+      "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 14:25",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection"
+    },
+    {
+      "id": "2026-12-18_0041",
+      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+      "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared ap…",
+      "one_line": "We rank the 10 best AI decision models of 2026 by independent Decision Index score.",
+      "one_line_kr": "We rank the 10 best AI decision models of 2026 by independent Decision Index score.",
+      "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 11:26",
+      "collect_date": "2026-12-18",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/How-an-AI-decision-model-works-150x150.png",
+      "type": "가격변경",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Best AI Decision Models in 2026: 10 Models Ranked and Compared"
+    },
+    {
+      "id": "2026-12-18_0042",
+      "title": "The EU AI Act and UK AI regulation: A product law perspective - Hogan Lovells Cadwalader",
+      "summary": "The EU AI Act and UK AI regulation: A product law perspective Hogan Lovells Cadwalader",
+      "one_line": "The EU AI Act and UK AI regulation: A product law perspective Hogan Lovells Cadwalader",
+      "one_line_kr": "The EU AI Act and UK AI regulation: A product law perspective Hogan Lovells Cadwalader",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFhWWC1JYjV2eElqSFRFSWNqXzJ4ZFR2R0xpUVVNLU0yUXJqQVpKQ19Xb3FLRC1KQ1A2WjhsRDFnQTY5czB1MmFlbGhSZmFjNTRrWjlZVGtfZXd1TC1OclYxenpoVHN4U2tTejE5M2xsakluTF9zZXQxZV9zNi0zZGQwTVAxemRSVmhHeHZiTEFDbzNZazJjeFV6RlM?oc=5",
+      "source": "AI Regulation News",
+      "category": "AI법률",
+      "badge": "gnews",
+      "lang": "en",
+      "date": "2026-10-19 16:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "The EU AI Act and UK AI regulation: A product law perspective - Hogan Lovells Cadwalader"
+    },
+    {
+      "id": "2026-12-18_0043",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models - Al Jazeera",
+      "summary": "Newsweek sues OpenAI, alleging copyright violations in training its models Al Jazeera",
+      "one_line": "Newsweek sues OpenAI, alleging copyright violations in training its models Al Jazeera",
+      "one_line_kr": "Newsweek sues OpenAI, alleging copyright violations in training its models Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9yVUFDOWVhekJ5enlqZlhXTmRHS3hta2NGMWdMWVU2QTR4Zl9QVzVXMXUwb0hBVVZGaDJ2ZXYwLUEyLWZ3YWQxVFdiOWN4SWszcmcwZU1HOWRNZU4tZUs1UE5rU0k4Mkx0aGFDQnhITkI0VzhoUGx3dFVBMndSWlJOSWJWUENWbzUyTFNOWDA3UjJPazRXdDRDRENJV0hjZGZUY1FZanpIUUQ5UGpuUkFYUkR0Z3AxalHSAb8BQVVfeXFMT0plamZWMldkQ3lNOEIxX3dmNWRmSWZnbHY4X1FicU4ya2hVLWQ5aVVZZ0xtd3NUNlF0SllUS183MkJMeF9FaGtCNzh4ZldYOWhaQUo0aEpxOEhZM3g3eVgyZ0VqWWNIU01Oc3dlZUJWNWprNVp3cF96eDlFT1ByVVdPVTd6RnhiTFFVNlcyanFCYUdYOUJvcHY1LXNtd2dFbDQ4SXRUTWpwRDdnNEU2SERMQ0U5N3NCakdEZVlDTk0?oc=5",
+      "source": "AI Copyright Law",
+      "category": "AI법률",
+      "badge": "gnews",
+      "lang": "en",
+      "date": "2026-12-18 06:48",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Newsweek sues OpenAI, alleging copyright violations in training its models - Al Jazeera"
+    },
+    {
+      "id": "2026-12-18_0044",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to p…",
+      "one_line": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in…",
+      "one_line_kr": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in…",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning"
+    },
+    {
+      "id": "2026-12-18_0045",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, wh…",
+      "one_line": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical…",
+      "one_line_kr": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical…",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Calibrating Agentic LLMs for Clinical Prediction"
+    },
+    {
+      "id": "2026-12-18_0046",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly stud…",
+      "one_line": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math…",
+      "one_line_kr": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math…",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?"
+    },
+    {
+      "id": "2026-12-18_0047",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-…",
+      "one_line": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires…",
+      "one_line_kr": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires…",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction"
+    },
+    {
+      "id": "2026-12-18_0048",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromis…",
+      "one_line": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft,…",
+      "one_line_kr": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft,…",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics"
+    },
+    {
+      "id": "2026-12-18_0049",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natu…",
+      "one_line": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces…",
+      "one_line_kr": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces…",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization"
+    },
+    {
+      "id": "2026-12-18_0050",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "summary": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement m…",
+      "one_line": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own…",
+      "one_line_kr": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own…",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "기능추가",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams"
+    },
+    {
+      "id": "2026-12-18_0051",
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "summary": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but…",
+      "one_line": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the…",
+      "one_line_kr": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the…",
+      "url": "https://arxiv.org/abs/2612.25352",
+      "source": "ArXiv AI",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills"
+    },
+    {
+      "id": "2026-12-18_0052",
+      "title": "Zero Entropy Speculative Decoding",
+      "summary": "arXiv:2612.25280v1 Announce Type: new Abstract: In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the sequence dimension. A key challenge of speculative decoding is the entropy of the tar…",
+      "one_line": "arXiv:2612.25280v1 Announce Type: new Abstract: In speculative decoding, a lightweight draft model proposes a sequence…",
+      "one_line_kr": "arXiv:2612.25280v1 Announce Type: new Abstract: In speculative decoding, a lightweight draft model proposes a sequence…",
+      "url": "https://arxiv.org/abs/2612.25280",
+      "source": "ArXiv ML",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Zero Entropy Speculative Decoding"
+    },
+    {
+      "id": "2026-12-18_0053",
+      "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+      "summary": "arXiv:2612.25367v1 Announce Type: new Abstract: Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires computationally expensive iterative solvers. We introduce a deterministic deeplea…",
+      "one_line": "arXiv:2612.25367v1 Announce Type: new Abstract: Bayesian inverse problems provide principled image reconstruction…",
+      "one_line_kr": "arXiv:2612.25367v1 Announce Type: new Abstract: Bayesian inverse problems provide principled image reconstruction…",
+      "url": "https://arxiv.org/abs/2612.25367",
+      "source": "ArXiv ML",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Neural Posterior Inference by Bayesian-Informed Losses"
+    },
+    {
+      "id": "2026-12-18_0054",
+      "title": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion",
+      "summary": "arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from the posterior of the forward process, with the network's estimate in the place of the clean image. Even with the exact denoiser, this step has the right mean an…",
+      "one_line": "arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from…",
+      "one_line_kr": "arXiv:2612.25401v1 Announce Type: new Abstract: The ancestral sampler of a diffusion model draws each reverse step from…",
+      "url": "https://arxiv.org/abs/2612.25401",
+      "source": "ArXiv ML",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion"
+    },
+    {
+      "id": "2026-12-18_0055",
+      "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
+      "summary": "arXiv:2612.25419v1 Announce Type: new Abstract: Recent work proposes that the directions found by the Jacobian lens, called J-space, form a global workspace in language models: a shared representation that many downstream computations read. Because J-space is defined by its effec…",
+      "one_line": "arXiv:2612.25419v1 Announce Type: new Abstract: Recent work proposes that the directions found by the Jacobian lens,…",
+      "one_line_kr": "arXiv:2612.25419v1 Announce Type: new Abstract: Recent work proposes that the directions found by the Jacobian lens,…",
+      "url": "https://arxiv.org/abs/2612.25419",
+      "source": "ArXiv ML",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position"
+    },
+    {
+      "id": "2026-12-18_0056",
+      "title": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks",
+      "summary": "arXiv:2612.25426v1 Announce Type: new Abstract: Neural networks are known to exhibit spectral bias, often learning low-frequency components faster than high-frequency components. This limitation is especially important in scientific machine learning, where sharp gradients, bounda…",
+      "one_line": "arXiv:2612.25426v1 Announce Type: new Abstract: Neural networks are known to exhibit spectral bias, often learning…",
+      "one_line_kr": "arXiv:2612.25426v1 Announce Type: new Abstract: Neural networks are known to exhibit spectral bias, often learning…",
+      "url": "https://arxiv.org/abs/2612.25426",
+      "source": "ArXiv ML",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks"
+    },
+    {
+      "id": "2026-12-18_0057",
+      "title": "A Laboratory Model for Studying a Simplified Transformer",
+      "summary": "arXiv:2612.25429v1 Announce Type: new Abstract: A Transformer used in practice is a complex model with many interacting components. This makes it difficult to understand what each component does and how the model learns to solve a task. To study these questions, we propose a labo…",
+      "one_line": "arXiv:2612.25429v1 Announce Type: new Abstract: A Transformer used in practice is a complex model with many interacting…",
+      "one_line_kr": "arXiv:2612.25429v1 Announce Type: new Abstract: A Transformer used in practice is a complex model with many interacting…",
+      "url": "https://arxiv.org/abs/2612.25429",
+      "source": "ArXiv ML",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "A Laboratory Model for Studying a Simplified Transformer"
+    },
+    {
+      "id": "2026-12-18_0058",
+      "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+      "summary": "arXiv:2612.25288v1 Announce Type: new Abstract: Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do …",
+      "one_line": "arXiv:2612.25288v1 Announce Type: new Abstract: Recent video generation models can produce compelling motion from…",
+      "one_line_kr": "arXiv:2612.25288v1 Announce Type: new Abstract: Recent video generation models can produce compelling motion from…",
+      "url": "https://arxiv.org/abs/2612.25288",
+      "source": "ArXiv CV",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Agentic Programming of Articulated Motion for Video Authoring and Editing"
+    },
+    {
+      "id": "2026-12-18_0059",
+      "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
+      "summary": "arXiv:2612.25314v1 Announce Type: new Abstract: Long-horizon video generation requires remembering more than the recent past. Autoregressive (AR) generators typically rely on bounded KV caches that discard older information, limiting visual consistency as generation continues. We…",
+      "one_line": "arXiv:2612.25314v1 Announce Type: new Abstract: Long-horizon video generation requires remembering more than the recent…",
+      "one_line_kr": "arXiv:2612.25314v1 Announce Type: new Abstract: Long-horizon video generation requires remembering more than the recent…",
+      "url": "https://arxiv.org/abs/2612.25314",
+      "source": "ArXiv CV",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation"
+    },
+    {
+      "id": "2026-12-18_0060",
+      "title": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting",
+      "summary": "arXiv:2612.25372v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) relies on Structure from Motion (SfM), typically COLMAP, to estimate camera poses. COLMAP has $\\approx$100 parameters for feature extraction, matching, and incremental mapping. 3DGS pipelines rarely tune…",
+      "one_line": "arXiv:2612.25372v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) relies on Structure from Motion (SfM),…",
+      "one_line_kr": "arXiv:2612.25372v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) relies on Structure from Motion (SfM),…",
+      "url": "https://arxiv.org/abs/2612.25372",
+      "source": "ArXiv CV",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting"
+    },
+    {
+      "id": "2026-12-18_0061",
+      "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+      "summary": "arXiv:2612.25388v1 Announce Type: new Abstract: GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We id…",
+      "one_line": "arXiv:2612.25388v1 Announce Type: new Abstract: GANs are appealing because they generate sharp images with a single…",
+      "one_line_kr": "arXiv:2612.25388v1 Announce Type: new Abstract: GANs are appealing because they generate sharp images with a single…",
+      "url": "https://arxiv.org/abs/2612.25388",
+      "source": "ArXiv CV",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Magnitude-preserving Discriminators Enable Efficient GANs"
+    },
+    {
+      "id": "2026-12-18_0062",
+      "title": "SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation",
+      "summary": "arXiv:2612.25396v1 Announce Type: new Abstract: Counterfactual explanations, i.e., visualisations of the closest possible world in which a model would have decided differently, are intuitive and actionable. Yet, counterfactual explanations for 2D segmentation are under-specified,…",
+      "one_line": "arXiv:2612.25396v1 Announce Type: new Abstract: Counterfactual explanations, i.e., visualisations of the closest…",
+      "one_line_kr": "arXiv:2612.25396v1 Announce Type: new Abstract: Counterfactual explanations, i.e., visualisations of the closest…",
+      "url": "https://arxiv.org/abs/2612.25396",
+      "source": "ArXiv CV",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation"
+    },
+    {
+      "id": "2026-12-18_0063",
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted p…",
+      "one_line": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and…",
+      "one_line_kr": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and…",
+      "url": "https://arxiv.org/abs/2612.25259",
+      "source": "ArXiv CL",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG"
+    },
+    {
+      "id": "2026-12-18_0064",
+      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+      "summary": "arXiv:2612.25428v1 Announce Type: new Abstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce small open models with strong knowledge of …",
+      "one_line": "arXiv:2612.25428v1 Announce Type: new Abstract: Open language models are trained mostly on English text and often give…",
+      "one_line_kr": "arXiv:2612.25428v1 Announce Type: new Abstract: Open language models are trained mostly on English text and often give…",
+      "url": "https://arxiv.org/abs/2612.25428",
+      "source": "ArXiv CL",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "CulTURLU: Learning Turkish Culture, Keeping General Skills"
+    },
+    {
+      "id": "2026-12-18_0065",
+      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "summary": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from changing performance within classes. We st…",
+      "one_line": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness…",
+      "one_line_kr": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness…",
+      "url": "https://arxiv.org/abs/2612.25438",
+      "source": "ArXiv CL",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers"
+    },
+    {
+      "id": "2026-12-18_0066",
+      "title": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling",
+      "summary": "arXiv:2612.25443v1 Announce Type: new Abstract: A deployed named entity recognition (NER) system's misses leave no trace in its output, so its recall on a new, unlabeled corpus cannot be measured from predictions alone. We run several heterogeneous NER systems on one corpus and t…",
+      "one_line": "arXiv:2612.25443v1 Announce Type: new Abstract: A deployed named entity recognition (NER) system's misses leave no…",
+      "one_line_kr": "arXiv:2612.25443v1 Announce Type: new Abstract: A deployed named entity recognition (NER) system's misses leave no…",
+      "url": "https://arxiv.org/abs/2612.25443",
+      "source": "ArXiv CL",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "논문",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling"
+    },
+    {
+      "id": "2026-12-18_0067",
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "summary": "arXiv:2612.25450v1 Announce Type: new Abstract: Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We created a benchmark (CE-Agree) consisting of …",
+      "one_line": "arXiv:2612.25450v1 Announce Type: new Abstract: Does agreement at an embedded verb location depend on the number of a…",
+      "one_line_kr": "arXiv:2612.25450v1 Announce Type: new Abstract: Does agreement at an embedded verb location depend on the number of a…",
+      "url": "https://arxiv.org/abs/2612.25450",
+      "source": "ArXiv CL",
+      "category": "논문",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-17 14:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding"
+    },
+    {
+      "id": "2026-12-18_0068",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers lik…",
+      "one_line": "Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty…",
+      "one_line_kr": "Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "source": "MIT Tech Review",
+      "category": "비즈니스",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-18 03:30",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Longevity seekers are usually the bad guys. One couple wants to flip the script."
+    },
+    {
+      "id": "2026-12-18_0069",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "summary": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks aro…",
+      "one_line": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the…",
+      "one_line_kr": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Tech Review",
+      "category": "비즈니스",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 22:10",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "The Download: AI’s year in 10 charts and China’s grip on rare earths"
+    },
+    {
+      "id": "2026-12-18_0070",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lantha…",
+      "one_line": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the…",
+      "one_line_kr": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source": "MIT Tech Review",
+      "category": "비즈니스",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 20:00",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Why is the world so worried about China’s control of rare earths?"
+    },
+    {
+      "id": "2026-12-18_0071",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of cou…",
+      "one_line": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world,…",
+      "one_line_kr": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world,…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review",
+      "category": "비즈니스",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-17 18:40",
+      "collect_date": "2026-12-18",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "These 10 charts show what changed in AI in 2026"
+    },
     {
       "id": "2026-12-17_0000",
       "title": "공무원이 직접 만든 AI 프로그램 60종…전남광주, 행정 AX 본격화",
@@ -7304,1623 +8816,6 @@
         "class": "star"
       },
       "title_kr": "The EV transition is coming. What happens to gas stations?"
-    },
-    {
-      "id": "2026-12-10_0000",
-      "title": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
-      "summary": "오픈AI가 개인 AI 에이전트 ‘닷츠(Dots)’를 통해 사용자 대신 전화를 거는 기능을 소규모로 시험하고 있다. 구글과 스페이스X, 스타트업 피클에 이어 오픈AI도 전화 대행에 나서며, 개인 AI 비서 경쟁이 다른 사람과 직접 통화해 업무를 처리하는 영역으로 넓어지고 있다.닷츠 개발을 이끄는 사미르 아흐메드는 9일(현지시간) X를 통해 “닷츠가 사용자를 대신해 전화하는 기능을 소규모 그룹부터 테스트하고 있다”고 밝혔다. 통화할 때는 자신이 AI 비서라는 사실을 항상 알릴 것이라고 설명했다.이번 …",
-      "one_line": "오픈AI가 개인 AI 에이전트 ‘닷츠(Dots)’를 통해 사용자 대신 전화를 거는 기능을 소규모로 시험하고 있다.",
-      "one_line_kr": "오픈AI가 개인 AI 에이전트 ‘닷츠(Dots)’를 통해 사용자 대신 전화를 거는 기능을 소규모로 시험하고 있다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 18:44",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류"
-    },
-    {
-      "id": "2026-12-10_0001",
-      "title": "앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용",
-      "summary": "앤트로픽이 클로드로 만든 업무용 앱과 대시보드 등을 조직 안에서 찾아 재사용하는 ‘익스플로어(Explore)’를 공개했다. 직원들이 비슷한 도구를 따로 만드는 일을 줄이고, 동료가 만든 결과물을 자기 업무에 맞게 수정해 활용하도록 하는 기능이다.앤트로픽은 9일(현지시간) 공식 블로그를 통해 익스플로어를 웹과 데스크톱에 베타 버전으로 출시했다고 밝혔다. 팀(Team)과 엔터프라이즈(Enterprise) 고객에게는 조직별 페이지를 제공하며, 일반 이용자를 위한 공개 페이지도 마련했다.공유 대상인 ‘아…",
-      "one_line": "앤트로픽이 클로드로 만든 업무용 앱과 대시보드 등을 조직 안에서 찾아 재사용하는 ‘익스플로어(Explore)’를 공개했다.",
-      "one_line_kr": "앤트로픽이 클로드로 만든 업무용 앱과 대시보드 등을 조직 안에서 찾아 재사용하는 ‘익스플로어(Explore)’를 공개했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218312",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 18:28",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "도구출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용"
-    },
-    {
-      "id": "2026-12-10_0002",
-      "title": "오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소",
-      "summary": "오픈AI가 AI 에이전트 16개를 협업시켜 마쓰다 자동차의 공기저항을 9.3% 줄이는 설계안을 시뮬레이션에서 찾아냈다. 범용 AI의 추론과 코딩, 도구 활용 능력을 자동차 설계에 적용한 사례로, 첨단 모델의 활용 범위가 전문 엔지니어링으로 넓어지고 있다.오픈AI는 9일(현지시간) 마쓰다의 공기역학·충돌 안전팀과 진행한 공동 연구 결과를 공개했다. 엔지니어들이 사용하는 설계·해석 도구를 AI에 연결해 설계안 작성부터 시뮬레이션, 결과 분석과 수정까지 반복하도록 했다.공기역학 연구는 그릴과 보닛 사이…",
-      "one_line": "범용 AI의 추론과 코딩, 도구 활용 능력을 자동차 설계에 적용한 사례로, 첨단 모델의 활용 범위가 전문 엔지니어링으로 넓어지고 있다.오픈AI는 9일(현지시간) 마쓰다의 공기역학·충돌 안전팀과 진행한 공동 연구…",
-      "one_line_kr": "범용 AI의 추론과 코딩, 도구 활용 능력을 자동차 설계에 적용한 사례로, 첨단 모델의 활용 범위가 전문 엔지니어링으로 넓어지고 있다.오픈AI는 9일(현지시간) 마쓰다의 공기역학·충돌 안전팀과 진행한 공동 연구…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 18:12",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "오픈AI, AI 에이전트 16개로 자동차 설계 개선…공기저항 9.3% 감소"
-    },
-    {
-      "id": "2026-12-10_0003",
-      "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야",
-      "summary": "같은 AI 모델로 코딩 작업을 수행해도 성공률은 비슷하면서 실행 도구(하네스)에 따라 비용이 최대 5.1배 차이 난다는 연구 결과가 나왔다. 복잡한 기능을 추가하는 데 앞서 작업 성공에 필요한 기능과 불필요한 비용을 구분해야 한다는 지적이다.미국 UC버클리와 아레나 연구진은 3일(현지시간) 아카이브에 공개한 논문 ‘하네스택스(HarnessTax)’에서 '클로드 코드'와 오픈AI의 '코덱스 CLI', 오픈소스 도구 '파이(Pi)'를 비교했다. 8개 AI 모델을 대상으로 4개 코딩 벤치마크에서 작업 …",
-      "one_line": "복잡한 기능을 추가하는 데 앞서 작업 성공에 필요한 기능과 불필요한 비용을 구분해야 한다는 지적이다.미국 UC버클리와 아레나 연구진은 3일(현지시간) 아카이브에 공개한 논문 ‘하네스택스(HarnessTax)’에서…",
-      "one_line_kr": "복잡한 기능을 추가하는 데 앞서 작업 성공에 필요한 기능과 불필요한 비용을 구분해야 한다는 지적이다.미국 UC버클리와 아레나 연구진은 3일(현지시간) 아카이브에 공개한 논문 ‘하네스택스(HarnessTax)’에서…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218314",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 17:45",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야"
-    },
-    {
-      "id": "2026-12-10_0004",
-      "title": "암호학자들, 클로드 암호 해독 제한에 반발…“정당한 연구도 차단”",
-      "summary": "앤트로픽이 '클로드'를 이용한 암호 해독법 개발을 제한하자 암호학자와 보안 연구자들이 반발했다. 안전한 암호를 설계하려면 공격 가능성도 검증해야 하는데, 광범위한 제한이 정상적인 연구까지 막을 수 있다는 지적이다.앤트로픽은 8일(현지시간) 사용 정책 개정을 발표하고, 널리 쓰이는 암호를 해독하는 새로운 방법이나 기존 공격 기법을 개선하는 데 클로드를 이용하지 못하도록 했다. 해당 암호의 안전성을 뒷받침하는 수학적 문제를 해결하는 연구도 제한 대상에 포함했다.안전장치는 ‘클로드 오퍼스 5.5’ ‘페…",
-      "one_line": "안전한 암호를 설계하려면 공격 가능성도 검증해야 하는데, 광범위한 제한이 정상적인 연구까지 막을 수 있다는 지적이다.앤트로픽은 8일(현지시간) 사용 정책 개정을 발표하고, 널리 쓰이는 암호를 해독하는 새로운…",
-      "one_line_kr": "안전한 암호를 설계하려면 공격 가능성도 검증해야 하는데, 광범위한 제한이 정상적인 연구까지 막을 수 있다는 지적이다.앤트로픽은 8일(현지시간) 사용 정책 개정을 발표하고, 널리 쓰이는 암호를 해독하는 새로운…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218316",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 17:26",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "기능추가",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "암호학자들, 클로드 암호 해독 제한에 반발…“정당한 연구도 차단”"
-    },
-    {
-      "id": "2026-12-10_0005",
-      "title": "앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야”",
-      "summary": "앤트로픽이 AI의 위험 행동을 줄이려면 사후학습뿐 아니라 사전학습 데이터 관리도 강화해야 한다는 연구 결과를 공개했다. 학습 자료에서 습득한 일부 행동은 이후 안전성 훈련으로도 완전히 제거되지 않는다는 설명이다.앤트로픽 정렬 과학팀은 9일(현지시간) 공개한 연구에서 사전학습 데이터가 유해 출력과 백도어, 잘못된 믿음 등의 형성에 기여할 수 있다고 밝혔다. 연구진은 개발자들이 사전학습 데이터가 모델 정렬에 미치는 영향을 과소평가하고 있을 수 있다고 지적했다.정렬(Alignment)은 AI가 개발자와…",
-      "one_line": "앤트로픽이 AI의 위험 행동을 줄이려면 사후학습뿐 아니라 사전학습 데이터 관리도 강화해야 한다는 연구 결과를 공개했다.",
-      "one_line_kr": "앤트로픽이 AI의 위험 행동을 줄이려면 사후학습뿐 아니라 사전학습 데이터 관리도 강화해야 한다는 연구 결과를 공개했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218298",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 17:18",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "앤트로픽 “AI 안전 훈련만으로 부족…사전학습 데이터부터 관리해야”"
-    },
-    {
-      "id": "2026-12-10_0006",
-      "title": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
-      "summary": "오픈AI가 전자기기 펌웨어의 보안 취약점을 찾아내는 기업용 서비스를 준비하고 있다. 소스코드 점검에서 실제 기기에 탑재된 실행 코드 분석으로 대상을 넓히며 보안 사업을 확대한다.포춘은 8일(현지시간) 그렉 브록먼 오픈AI 공동 창업자 겸 사장이 ‘브레인스톰 AI’ 컨퍼런스에서 ‘바이너리 스캐닝’ 서비스 출시 계획을 공개했다고 보도했다.브록먼 사장은 보안 특화 모델 ‘GPT-6.2 사이버’가 “바이너리 분석에서 새로운 수준의 역량에 도달했다”며 소스코드뿐 아니라 실제 기기에서 실행되는 펌웨어에서도 …",
-      "one_line": "소스코드 점검에서 실제 기기에 탑재된 실행 코드 분석으로 대상을 넓히며 보안 사업을 확대한다.포춘은 8일(현지시간) 그렉 브록먼 오픈AI 공동 창업자 겸 사장이 ‘브레인스톰 AI’ 컨퍼런스에서 ‘바이너리 스캐닝’…",
-      "one_line_kr": "소스코드 점검에서 실제 기기에 탑재된 실행 코드 분석으로 대상을 넓히며 보안 사업을 확대한다.포춘은 8일(현지시간) 그렉 브록먼 오픈AI 공동 창업자 겸 사장이 ‘브레인스톰 AI’ 컨퍼런스에서 ‘바이너리 스캐닝’…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218313",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 16:58",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진"
-    },
-    {
-      "id": "2026-12-10_0007",
-      "title": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임",
-      "summary": "오픈AI가 개인 AI 에이전트 '닷츠(Dots)'에 전용 이메일 주소를 부여하는 기능을 출시했다. 이용자가 '챗GPT'를 열지 않고도 이메일로 업무를 맡기고 결과를 공유할 수 있도록 활용 범위를 넓혔다.오픈AI는 8일(현지시간) 공식 발표를 통해 닷츠에 이메일로 작업을 요청하고 자체 주소로 답변을 받는 '닷메일(Dotmail)' 기능을 공개했다.챗GPT 프로와 비즈니스 이용자에게 차례로 제공하며, 엔터프라이즈는 관리자 미리보기로 지원한다. 플러스 이용자에게도 추후 제공할 예정이다.이용자는 닷츠에 …",
-      "one_line": "오픈AI가 개인 AI 에이전트 '닷츠(Dots)'에 전용 이메일 주소를 부여하는 기능을 출시했다.",
-      "one_line_kr": "오픈AI가 개인 AI 에이전트 '닷츠(Dots)'에 전용 이메일 주소를 부여하는 기능을 출시했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218310",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 16:50",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임"
-    },
-    {
-      "id": "2026-12-10_0008",
-      "title": "오픈AI, '챗GPT' 폭력 위험 감지 시 대화 종료·계정 정지",
-      "summary": "오픈AI가 '챗GPT'에서 이용자의 폭력 위험 징후를 감지하면 경고를 보내고, 필요에 따라 대화를 종료하거나 계정을 일시 정지하는 안전장치를 도입했다. 기존에는 심각한 위험이 확인된 뒤 계정 정지 등의 조치를 취했지만, 앞으로는 위험 징후가 나타나는 초기 단계부터 개입한다는 것이 핵심이다.오픈AI는 9일(현지시간) 공식 블로그를 통해 온라인 안전 및 폭력 예방 전문기관 문샷(Moonshot)과 공동 개발한 새로운 보호 조치를 공개했다.오픈AI는 기존에도 폭력적인 요청에 대한 답변을 거부하고, 심각…",
-      "one_line": "기존에는 심각한 위험이 확인된 뒤 계정 정지 등의 조치를 취했지만, 앞으로는 위험 징후가 나타나는 초기 단계부터 개입한다는 것이 핵심이다.오픈AI는 9일(현지시간) 공식 블로그를 통해 온라인 안전 및 폭력 예방…",
-      "one_line_kr": "기존에는 심각한 위험이 확인된 뒤 계정 정지 등의 조치를 취했지만, 앞으로는 위험 징후가 나타나는 초기 단계부터 개입한다는 것이 핵심이다.오픈AI는 9일(현지시간) 공식 블로그를 통해 온라인 안전 및 폭력 예방…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218303",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 16:38",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "API변경",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "오픈AI, '챗GPT' 폭력 위험 감지 시 대화 종료·계정 정지"
-    },
-    {
-      "id": "2026-12-10_0009",
-      "title": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발",
-      "summary": "앤트로픽과 오픈AI, 주요 보안 기업들이 AI 에이전트의 신원과 접근 권한을 관리하기 위한 개방형 표준을 공동 개발했다. 기업에서 여러 AI 에이전트를 동시에 운영할 때 개별 에이전트에 필요한 권한만 부여하고 활동을 추적할 수 있도록 한 것이다.앤트로픽은 8일(현지시간) 공식 블로그를 통해 AI 에이전트용 권한 부여 표준 'WAG(Workload Authorization Grant)'를 소개하고, 자사 서비스에 지원 기능을 도입한다고 발표했다.현재 기업에서는 여러 AI 에이전트가 공통 API 키나…",
-      "one_line": "보안 기업들이 AI 에이전트의 신원과 접근 권한을 관리하기 위한 개방형 표준을 공동 개발했다.",
-      "one_line_kr": "보안 기업들이 AI 에이전트의 신원과 접근 권한을 관리하기 위한 개방형 표준을 공동 개발했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218300",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 16:32",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "기능추가",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발"
-    },
-    {
-      "id": "2026-12-10_0010",
-      "title": "인피닉, 전국 11개 파트너사와 AI 사업 확대...2027년 공동 사업 발굴",
-      "summary": "인피닉은 서울 스페이스쉐어 삼성역점에서 ‘인피닉 오론 파트너스데이 2026’을 개최했다고 10일 밝혔다. 올해 처음 열린 이번 행사에는 아시아나IDT와 코오롱베니트를 비롯해 경기·강원·대전·대구·부산·여수·광주 등 전국 각지에서 활동하는 11개 파트너사가 참석했다. 이번 행사는 인피닉의 AI 기술과 파트너사의 산업별 전문성을 결합해 시장 접점을 넓히기 위해 마련됐다. 파트너사별 고객 기반과 사업 역량을 활용해 신규 고객을 확보하고 산업별 특성에 맞는 AI 사업을 공동으로 추진하는 것이 핵심이다.이…",
-      "one_line": "파트너사별 고객 기반과 사업 역량을 활용해 신규 고객을 확보하고 산업별 특성에 맞는 AI 사업을 공동으로 추진하는 것이 핵심이다.이…",
-      "one_line_kr": "파트너사별 고객 기반과 사업 역량을 활용해 신규 고객을 확보하고 산업별 특성에 맞는 AI 사업을 공동으로 추진하는 것이 핵심이다.이…",
-      "url": "http://www.newstheai.com/news/articleView.html?idxno=22089",
-      "source": "더에이아이",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 15:21",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "인피닉, 전국 11개 파트너사와 AI 사업 확대...2027년 공동 사업 발굴"
-    },
-    {
-      "id": "2026-12-10_0011",
-      "title": "의료 연구의 새 도구로 부상하는 AI...질병 원인 찾고 치료 가설 제시",
-      "summary": "AI가 질병 연구의 역할을 넓히고 있다. 기존에는 연구자가 세운 가설을 검증하거나 방대한 의료 데이터를 분석하는 데 주로 활용됐다면, 최근에는 질병과 관련된 유전 변이를 찾아내고 새로운 치료 방법을 제안하는 단계까지 발전하고 있다. AI가 제시한 치료 가설을 연구진이 실제 세포 실험으로 검증하거나, 환자의 증상과 검사 결과를 분석해 다음 진단에 필요한 검사를 제안하는 사례도 등장했다. 아스테로모프, 구글 딥마인드, 마이크로소프트(MS)는 각각 치료 가설 도출, 유전자 기능 예측, 임상 진단 지원 …",
-      "one_line": "AI가 질병 연구의 역할을 넓히고 있다.",
-      "one_line_kr": "AI가 질병 연구의 역할을 넓히고 있다.",
-      "url": "http://www.newstheai.com/news/articleView.html?idxno=22087",
-      "source": "더에이아이",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 13:56",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "기능추가",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "의료 연구의 새 도구로 부상하는 AI...질병 원인 찾고 치료 가설 제시"
-    },
-    {
-      "id": "2026-12-10_0012",
-      "title": "파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
-      "summary": "파네시아가 미국 고성능 컴퓨팅 기업 원스톱시스템즈(OSS)와 손잡고 AI 데이터센터용 CXL 스위치 트레이를 공동 개발한다. 파네시아의 PCIe·CXL 통합 스위치 기술에 OSS의 고속 인터커넥트 기반 시스템 설계·제조 역량을 결합해 랙 단위 메모리 확장 솔루션 개발에 나선다. 양사는 9일(현지시간) 협력 계획을 발표했다. 이번 협업은 파네시아가 글로벌 시스템 제조사 및 기술 파트너들과 추진 중인 AI 데이터센터용 CXL 어플라이언스 구축 사업의 일환이다. OSS는 20년 이상 PCIe 등 고속 …",
-      "one_line": "파네시아가 미국 고성능 컴퓨팅 기업 원스톱시스템즈(OSS)와 손잡고 AI 데이터센터용 CXL 스위치 트레이를 공동 개발한다.",
-      "one_line_kr": "파네시아가 미국 고성능 컴퓨팅 기업 원스톱시스템즈(OSS)와 손잡고 AI 데이터센터용 CXL 스위치 트레이를 공동 개발한다.",
-      "url": "http://www.newstheai.com/news/articleView.html?idxno=22086",
-      "source": "더에이아이",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 13:27",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발"
-    },
-    {
-      "id": "2026-12-10_0013",
-      "title": "﻿[칼럼] AI는 가장 느린 산업 중 하나인 농업도 바꿀 수 있는가",
-      "summary": "생성형 AI가 금융·제조·의료 분야의 업무 방식을 바꾸면서 산업계의 관심은 피지컬 AI로 옮겨가고 있다. 그렇다면 하늘과 땅이 생산 조건을 정하고, 작물이 자라는 데 일정한 시간이 필요한 농업도 AI가 바꿀 수 있을까. 농업은 피지컬 AI에 까다로우면서도 의미 있는 시험대다. 대한민국 농가 경영주의 평균 연령은 67.7세며, 농가 인구 중 65세 이상 비중은 51.3%에 이른다. 정부가 올해 배정한 외국인 계절근로자는 10만9000명으로, 처음으로 10만 명을 넘었다. 2025년 농가소득은 546…",
-      "one_line": "정부가 올해 배정한 외국인 계절근로자는 10만9000명으로, 처음으로 10만 명을 넘었다.",
-      "one_line_kr": "정부가 올해 배정한 외국인 계절근로자는 10만9000명으로, 처음으로 10만 명을 넘었다.",
-      "url": "http://www.newstheai.com/news/articleView.html?idxno=22084",
-      "source": "더에이아이",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 11:36",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "﻿[칼럼] AI는 가장 느린 산업 중 하나인 농업도 바꿀 수 있는가"
-    },
-    {
-      "id": "2026-12-10_0014",
-      "title": "옥타코리아, AI 에이전트 보안 강화...엔터프라이즈·금융권 공략 확대",
-      "summary": "옥타가 AI 에이전트 보안을 앞세워 국내 엔터프라이즈 및 금융권 시장 공략을 강화한다. 기업의 AI 에이전트 활용이 확대되면서 기존 임직원 중심의 계정 관리 체계를 넘어 AI 에이전트의 신원과 접근 권한까지 통제해야 할 필요성이 커지고 있다는 판단에서다. 옥타코리아는 국내 영업 인력을 확대하고 대기업 및 금융권 고객 확보에 나선다고 10일 밝혔다. AI 에이전트 보안을 핵심 성장 분야로 삼는 한편, 파트너사와의 협력 및 고객 커뮤니티도 강화할 계획이다. AI 에이전트는 업무 시스템과 데이터에 직접…",
-      "one_line": "옥타가 AI 에이전트 보안을 앞세워 국내 엔터프라이즈 및 금융권 시장 공략을 강화한다.",
-      "one_line_kr": "옥타가 AI 에이전트 보안을 앞세워 국내 엔터프라이즈 및 금융권 시장 공략을 강화한다.",
-      "url": "http://www.newstheai.com/news/articleView.html?idxno=22083",
-      "source": "더에이아이",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 10:05",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "옥타코리아, AI 에이전트 보안 강화...엔터프라이즈·금융권 공략 확대"
-    },
-    {
-      "id": "2026-12-10_0015",
-      "title": "AA 건전지로 AI 구동...iHW, 초저전력 반도체 ‘인퍼트론’ 공개",
-      "summary": "iHW는 초저전력 AI 반도체 '인퍼트론(INFERTRON)'을 개발했다고 9일 밝혔다. 회사는 지난 10월 30일 인퍼트론으로 실시간 객체 탐지 모델 'YOLO v8'을 0.5와트(W)의 전력으로 구동하는 시연을 진행했다. 기존 디지털 신경망처리장치(NPU)와 동등한 정확도를 확보했으며, 여러 대의 카메라 영상을 동시에 처리할 수 있는 속도를 구현했다는 설명이다. 인퍼트론의 핵심은 뉴로모픽 기술과 아날로그 인메모리 컴퓨팅(ACiM)이다. 뉴로모픽은 인간 뇌의 신경망 구조와 작동 방식을 반도체에 …",
-      "one_line": "iHW는 초저전력 AI 반도체 '인퍼트론(INFERTRON)'을 개발했다고 9일 밝혔다.",
-      "one_line_kr": "iHW는 초저전력 AI 반도체 '인퍼트론(INFERTRON)'을 개발했다고 9일 밝혔다.",
-      "url": "http://www.newstheai.com/news/articleView.html?idxno=22082",
-      "source": "더에이아이",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-09 18:10",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "AA 건전지로 AI 구동...iHW, 초저전력 반도체 ‘인퍼트론’ 공개"
-    },
-    {
-      "id": "2026-12-10_0016",
-      "title": "마스오토·롯데글로벌로지스, 800km 자율주행 트레일러 운송 시작",
-      "summary": "마스오토와 롯데글로벌로지스는 인천-울산 왕복 노선에 35톤급 자율주행 트레일러를 투입한다고 9일 밝혔다. 해당 차량은 현대자동차 엑시언트를 기반으로 제작됐으며, 해외 수출용 조선 기자재를 운송한다. 40피트 컨테이너 기준 20톤이 넘는 화물을 싣고 주 5회 정기 운행할 예정이다. 차량에는 마스오토의 엔드투엔드(E2E) AI 자율주행 시스템 ‘마스 파일럿’이 적용됐다. E2E 방식은 주행 과정에서 수집한 데이터를 바탕으로 인지부터 주행 판단·제어까지 이어지는 과정을 AI 모델이 처리하는 기술이다. …",
-      "one_line": "차량에는 마스오토의 엔드투엔드(E2E) AI 자율주행 시스템 ‘마스 파일럿’이 적용됐다.",
-      "one_line_kr": "차량에는 마스오토의 엔드투엔드(E2E) AI 자율주행 시스템 ‘마스 파일럿’이 적용됐다.",
-      "url": "http://www.newstheai.com/news/articleView.html?idxno=22081",
-      "source": "더에이아이",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-09 17:51",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "마스오토·롯데글로벌로지스, 800km 자율주행 트레일러 운송 시작"
-    },
-    {
-      "id": "2026-12-10_0017",
-      "title": "AI 도입하는 금융권, 보안에서 챙겨야 할 5가지",
-      "summary": "인공지능(AI) 도입을 확대하는 금융권의 고민이 깊어지고 있다. 고객 대신 거래하는 AI의 신원과 권한을 검증하고, AI를 활용한 공격에도 대응해야 하기 때문이다. 최근 금융권을 겨냥한 연쇄 해킹 사고에서는 AI 침투테스트 도구를 활용한 흔적이 확인됐다. 공격자는 AI로 취약점을 찾아 빠르게 공격할 수 있지만, 금융사들은 정상 거래에 미칠 영향을 일일이 검토한 뒤 취약점을 수정해야 한다. 이에 공격과 방어의 격차는 더욱 커지고 있다. 10일 서울 여의도 IFC ONE에서 열린 한국핀테크산업협회 정…",
-      "one_line": "인공지능(AI) 도입을 확대하는 금융권의 고민이 깊어지고 있다.",
-      "one_line_kr": "인공지능(AI) 도입을 확대하는 금융권의 고민이 깊어지고 있다.",
-      "url": "https://byline.network/2026/12/10-767/",
-      "source": "바이라인네트워크",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 19:11",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "AI 도입하는 금융권, 보안에서 챙겨야 할 5가지"
-    },
-    {
-      "id": "2026-12-10_0018",
-      "title": "AI 시대, 네이버는 왜 물류에 1조원을 투자할까",
-      "summary": "흥미로운 점은 네이버가 지금 물류에 투자하는 주요 이유로 인공지능(AI)를 꼽았다는 사실입니다. AI 시대가 성큼 다가온 지금, 오프라인에서의 사용자 경험(UX)이 경쟁력이 될 것이라는 판단입니다. 그렇다면 네이버는 AI 시대에 왜 물류가 중요하다고 판단했을까요, 그리고 그동안의 물류 사업에서 무엇이 부족했고, 이를 채우기 위해 무엇을 직접 하려는 걸까요? 또 네이버가 이날 공개한 물류 사업 계획에서 여전히 비어 있는 부분은 무엇일까요?",
-      "one_line": "이유로 인공지능(AI)를 꼽았다는 사실입니다.",
-      "one_line_kr": "이유로 인공지능(AI)를 꼽았다는 사실입니다.",
-      "url": "https://byline.network/2026/12/10_naver/",
-      "source": "바이라인네트워크",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 17:26",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "AI 시대, 네이버는 왜 물류에 1조원을 투자할까"
-    },
-    {
-      "id": "2026-12-10_0019",
-      "title": "양자내성암호, 금융·교통·국방에 적용해보니",
-      "summary": "양자컴퓨터와 인공지능(AI) 기술의 발전으로 암호체계 전환의 중요성이 커지는 가운데, 양자내성암호(PQC)를 실제 시스템에 적용하려는 시도가 이어지고 있다. 기존 서비스를 유지하면서 새로운 암호를 적용하려면 시스템 간 호환성부터 처리 속도와 장비 성능에 미치는 영향까지 살펴야 한다. 과학기술정보통신부(이하 과기정통부)와 한국인터넷진흥원(KISA)은 9일 서울 잠실 시그니엘에서 열린 ‘2026년도 양자내성암호 전환 성과공유회’에서 분야별 시범전환 결과를 공개했다. 정부는 올해 통신·금융·교통·국방·…",
-      "one_line": "양자컴퓨터와 인공지능(AI) 기술의 발전으로 암호체계 전환의 중요성이 커지는 가운데, 양자내성암호(PQC)를 실제 시스템에 적용하려는 시도가 이어지고 있다.",
-      "one_line_kr": "양자컴퓨터와 인공지능(AI) 기술의 발전으로 암호체계 전환의 중요성이 커지는 가운데, 양자내성암호(PQC)를 실제 시스템에 적용하려는 시도가 이어지고 있다.",
-      "url": "https://byline.network/2026/12/10-764/",
-      "source": "바이라인네트워크",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 17:06",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "양자내성암호, 금융·교통·국방에 적용해보니"
-    },
-    {
-      "id": "2026-12-10_0020",
-      "title": "[웨비나] AI 에이전트 시대, 금융 데이터 관리가 달라져야 하는 이유",
-      "summary": "금융권에서 인공지능(AI)을 활용한 데이터 검색과 분석이 확대되면서 데이터 플랫폼의 역할도 달라지고 있다. 기존에는 사람이 데이터를 조회하고 결과를 판단했다면, 이제는 AI가 데이터를 직접 검색하고 시스템을 실행하는 단계로 이어지기 때문이다. AI가 잘못된 데이터를 받아들이면 이후 작업도 오류를 바탕으로 진행될 수 있어 데이터의 의미와 기준 시점, 접근 권한, 답변 근거를 함께 관리해야 한다는 지적이 나왔다.",
-      "one_line": "금융권에서 인공지능(AI)을 활용한 데이터 검색과 분석이 확대되면서 데이터 플랫폼의 역할도 달라지고 있다.",
-      "one_line_kr": "금융권에서 인공지능(AI)을 활용한 데이터 검색과 분석이 확대되면서 데이터 플랫폼의 역할도 달라지고 있다.",
-      "url": "https://byline.network/2026/12/1210-7/",
-      "source": "바이라인네트워크",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 14:30",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "[웨비나] AI 에이전트 시대, 금융 데이터 관리가 달라져야 하는 이유"
-    },
-    {
-      "id": "2026-12-10_0021",
-      "title": "[인터뷰] 직원마다 다른 AI 에이전트, 기업은 어떻게 관리할 것인가",
-      "summary": "기업이 AI 에이전트를 도입하는 속도보다 직원들이 AI 에이전트를 활용하는 속도가 더 빠르다. 기업이 어떤 AI를 도입할지, 어떻게 보안을 확보할지 고민하는 사이 직원들은 이미 자신이 구독한 AI 에이전트에 회사 업무를 맡기기 시작했다.",
-      "one_line": "기업이 AI 에이전트를 도입하는 속도보다",
-      "one_line_kr": "기업이 AI 에이전트를 도입하는 속도보다",
-      "url": "https://byline.network/2026/12/worksine/",
-      "source": "바이라인네트워크",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 13:04",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "[인터뷰] 직원마다 다른 AI 에이전트, 기업은 어떻게 관리할 것인가"
-    },
-    {
-      "id": "2026-12-10_0022",
-      "title": "메가존이 꿈꾸는 ‘로봇도 세탁기처럼 쓰는 세상’",
-      "summary": "현재 피지컬AI 학습 데이터는 곳곳에 병목 현상이 존재한다. 병목은 본격적으로 데이터를 모으기 전 로봇과 학습 플랫폼을 연결하는 단계에서도 발생한다.",
-      "one_line": "현재 피지컬AI 학습 데이터는 곳곳에 병목 현상이 존재한다.",
-      "one_line_kr": "현재 피지컬AI 학습 데이터는 곳곳에 병목 현상이 존재한다.",
-      "url": "https://byline.network/2026/12/3824982034820438203402/",
-      "source": "바이라인네트워크",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-10 10:55",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "메가존이 꿈꾸는 ‘로봇도 세탁기처럼 쓰는 세상’"
-    },
-    {
-      "id": "2026-12-10_0023",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "one_line": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses…",
-      "one_line_kr": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses…",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI News (영상)",
-      "category": "영상AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-10 03:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
-    },
-    {
-      "id": "2026-12-10_0024",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "one_line": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve…",
-      "one_line_kr": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve…",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI News (영상)",
-      "category": "영상AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-10 01:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "How Mazda and OpenAI are rethinking automotive design with Astra"
-    },
-    {
-      "id": "2026-12-10_0025",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "one_line": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
-      "one_line_kr": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI News (영상)",
-      "category": "영상AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-09 18:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "How much water and electricity does AI use?"
-    },
-    {
-      "id": "2026-12-10_0026",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "one_line": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "one_line_kr": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-10 11:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
-    },
-    {
-      "id": "2026-12-10_0027",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "one_line": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export…",
-      "one_line_kr": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export…",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-10 09:38",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Nvidia just issued a slew of new warnings about problems with its business"
-    },
-    {
-      "id": "2026-12-10_0028",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "one_line": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become…",
-      "one_line_kr": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become…",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-10 07:26",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Former product chief at X launches trust infrastructure startup called Foil"
-    },
-    {
-      "id": "2026-12-10_0029",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "one_line": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values…",
-      "one_line_kr": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values…",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-10 07:19",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z"
-    },
-    {
-      "id": "2026-12-10_0030",
-      "title": "Introducing ElevenAI: Building for the hybrid workforce",
-      "summary": "",
-      "one_line": "Introducing ElevenAI: Building for the hybrid workforce",
-      "one_line_kr": "Introducing ElevenAI: Building for the hybrid workforce",
-      "url": "https://elevenlabs.io/blog/elevenai",
-      "source": "ElevenLabs Blog",
-      "category": "영상AI",
-      "badge": "crawled",
-      "lang": "en",
-      "date": "2026-12-09 21:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Introducing ElevenAI: Building for the hybrid workforce"
-    },
-    {
-      "id": "2026-12-10_0031",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "summary": "",
-      "one_line": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "one_line_kr": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "HuggingFace Blog",
-      "category": "이미지·디자인AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-10 18:18",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
-    },
-    {
-      "id": "2026-12-10_0032",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "",
-      "one_line": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "one_line_kr": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "HuggingFace Blog",
-      "category": "이미지·디자인AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-10 04:14",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
-    },
-    {
-      "id": "2026-12-10_0033",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "",
-      "one_line": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "one_line_kr": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "HuggingFace Blog",
-      "category": "이미지·디자인AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-10 02:04",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
-    },
-    {
-      "id": "2026-12-10_0034",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "",
-      "one_line": "Can Your Agent's Memory Find the Answer?",
-      "one_line_kr": "Can Your Agent's Memory Find the Answer?",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "HuggingFace Blog",
-      "category": "이미지·디자인AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-09 09:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
-    },
-    {
-      "id": "2026-12-10_0035",
-      "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
-      "summary": "Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages are permanently lost. Memory-augmented me…",
-      "one_line": "Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows.",
-      "one_line_kr": "Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows.",
-      "url": "https://tldr.takara.ai/p/2612.12493",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-08 14:21",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Recoverable Context Compression for Long-Horizon LLM Agents"
-    },
-    {
-      "id": "2026-12-10_0036",
-      "title": "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification",
-      "summary": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as India, which have the greatest potential…",
-      "one_line": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in…",
-      "one_line_kr": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in…",
-      "url": "https://tldr.takara.ai/p/2612.12318",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-08 11:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification"
-    },
-    {
-      "id": "2026-12-10_0037",
-      "title": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds",
-      "summary": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. Wireless network digital twins (DTs) give the agent a …",
-      "one_line": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains…",
-      "one_line_kr": "Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains…",
-      "url": "https://tldr.takara.ai/p/2612.13520",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-09 02:09",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds"
-    },
-    {
-      "id": "2026-12-10_0038",
-      "title": "TotalChest: An Automatic 71-Structure Segmentation Model for Chest CT with Application to Anatomical Network Analysis",
-      "summary": "Background and Objective: Robust automated chest CT segmentation can support multistructure measurement in large cohorts. We developed TotalChest for 71-structure segmentation and evaluated applications to anatomical association networks and intercostal muscle quantification. Met…",
-      "one_line": "Background and Objective: Robust automated chest CT segmentation can support multistructure measurement in large…",
-      "one_line_kr": "Background and Objective: Robust automated chest CT segmentation can support multistructure measurement in large…",
-      "url": "https://tldr.takara.ai/p/2612.12612",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-08 16:21",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "TotalChest: An Automatic 71-Structure Segmentation Model for Chest CT with Application to Anatomical Network Analysis"
-    },
-    {
-      "id": "2026-12-10_0039",
-      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app a…",
-      "one_line": "Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files…",
-      "one_line_kr": "Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files…",
-      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-      "source": "GitHub Changelog",
-      "category": "개발AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-10 15:51",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app"
-    },
-    {
-      "id": "2026-12-10_0040",
-      "title": "Severity filters for GitHub Copilot code review",
-      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
-      "one_line": "The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
-      "one_line_kr": "The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "source": "GitHub Changelog",
-      "category": "개발AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-10 07:36",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Severity filters for GitHub Copilot code review"
-    },
-    {
-      "id": "2026-12-10_0041",
-      "title": "GitHub Copilot in Visual Studio — November update",
-      "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog.",
-      "one_line": "The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog.",
-      "one_line_kr": "The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
-      "source": "GitHub Changelog",
-      "category": "개발AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-08 08:47",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "도구출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "GitHub Copilot in Visual Studio — November update"
-    },
-    {
-      "id": "2026-12-10_0042",
-      "title": "Visual Studio Code 1.151 (Insiders)",
-      "summary": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
-      "one_line": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
-      "one_line_kr": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
-      "url": "https://code.visualstudio.com/updates/v1_151",
-      "source": "VS Code Release Notes",
-      "category": "개발AI",
-      "badge": "official",
-      "lang": "en",
-      "date": "2026-12-16 02:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Visual Studio Code 1.151 (Insiders)"
-    },
-    {
-      "id": "2026-12-10_0043",
-      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-      "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
-      "one_line": "December 9, 2026 — Muse leads on retention?",
-      "one_line_kr": "December 9, 2026 — Muse leads on retention?",
-      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-      "source": "Latent Space",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-10 13:44",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm posi"
-    },
-    {
-      "id": "2026-12-10_0044",
-      "title": "[AINews] Nano Banana 3: Editability is All You Need",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "one_line": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "one_line_kr": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "source": "Latent Space",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-09 21:07",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "[AINews] Nano Banana 3: Editability is All You Need"
-    },
-    {
-      "id": "2026-12-10_0045",
-      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appear…",
-      "one_line": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs.",
-      "one_line_kr": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs.",
-      "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-10 13:21",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed"
-    },
-    {
-      "id": "2026-12-10_0046",
-      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-      "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recogn…",
-      "one_line": "The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recogn…",
-      "one_line_kr": "The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recogn…",
-      "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-10 08:43",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model"
-    },
-    {
-      "id": "2026-12-10_0047",
-      "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
-      "summary": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge. The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built f…",
-      "one_line": "The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built f…",
-      "one_line_kr": "The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built f…",
-      "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-09 21:11",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks"
-    },
-    {
-      "id": "2026-12-10_0048",
-      "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-      "summary": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency a…",
-      "one_line": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live…",
-      "one_line_kr": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live…",
-      "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-09 20:34",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency"
-    },
-    {
-      "id": "2026-12-10_0049",
-      "title": "Grok Copyright Lawsuit: New York Times Sues SpaceX AI Unit Over Paywalled Articles, Stripped Notices - Tech Times",
-      "summary": "Grok Copyright Lawsuit: New York Times Sues SpaceX AI Unit Over Paywalled Articles, Stripped Notices Tech Times",
-      "one_line": "Grok Copyright Lawsuit: New York Times Sues SpaceX AI Unit Over Paywalled Articles, Stripped Notices Tech Times",
-      "one_line_kr": "Grok Copyright Lawsuit: New York Times Sues SpaceX AI Unit Over Paywalled Articles, Stripped Notices Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYUlWdVlYQ2NsdHY1Z1ctaWJ4X2ZGdWhfQWJZbUVKZi1za3VBU1ozRmdrUVQxMjJuanZTcS04aUMxblpIUTl6Z0N4dlV6WWxUMXhmak1PSWJ6eTJDbzVJUDBsYWlFVHdjbFpHcG5rTnRuVjVQd0hpNnBJT2ZjZ0pJTDJLWU9OT29zSnIzV21fLXNWaVJXVXRVdXh2Nk1UZ1pxZndhT2RjUmNaV3BuX293Z29XLXRIUi13dlpHYTZTdjFKRVFjaW5qLTBNcDlONlk1Q05NS2EzcUctOUVqcldjVTN6TFpORnR5?oc=5",
-      "source": "AI Copyright Law",
-      "category": "AI법률",
-      "badge": "gnews",
-      "lang": "en",
-      "date": "2026-12-09 21:20",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Grok Copyright Lawsuit: New York Times Sues SpaceX AI Unit Over Paywalled Articles, Stripped Notices - Tech Times"
-    },
-    {
-      "id": "2026-12-10_0050",
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of N…",
-      "one_line": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal…",
-      "one_line_kr": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal…",
-      "url": "https://arxiv.org/abs/2612.13797",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation"
-    },
-    {
-      "id": "2026-12-10_0051",
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one…",
-      "one_line": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced…",
-      "one_line_kr": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced…",
-      "url": "https://arxiv.org/abs/2612.13798",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulation"
-    },
-    {
-      "id": "2026-12-10_0052",
-      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-      "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a…",
-      "one_line": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on…",
-      "one_line_kr": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on…",
-      "url": "https://arxiv.org/abs/2612.13814",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "SDGYM Benchmarking generative relational models for synthetic data generation"
-    },
-    {
-      "id": "2026-12-10_0053",
-      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-      "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runt…",
-      "one_line": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern…",
-      "one_line_kr": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern…",
-      "url": "https://arxiv.org/abs/2612.13878",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference"
-    },
-    {
-      "id": "2026-12-10_0054",
-      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-      "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currentl…",
-      "one_line": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production…",
-      "one_line_kr": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production…",
-      "url": "https://arxiv.org/abs/2612.13894",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research"
-    },
-    {
-      "id": "2026-12-10_0055",
-      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-      "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise e…",
-      "one_line": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand…",
-      "one_line_kr": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand…",
-      "url": "https://arxiv.org/abs/2612.13901",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum"
-    },
-    {
-      "id": "2026-12-10_0056",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "summary": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attack…",
-      "one_line": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is…",
-      "one_line_kr": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is…",
-      "url": "https://arxiv.org/abs/2612.13924",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?"
-    },
-    {
-      "id": "2026-12-10_0057",
-      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
-      "summary": "arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probabi…",
-      "one_line": "arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative…",
-      "one_line_kr": "arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative…",
-      "url": "https://arxiv.org/abs/2612.13959",
-      "source": "ArXiv AI",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming"
-    },
-    {
-      "id": "2026-12-10_0058",
-      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
-      "summary": "arXiv:2612.13757v1 Announce Type: new Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and in…",
-      "one_line": "arXiv:2612.13757v1 Announce Type: new Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of…",
-      "one_line_kr": "arXiv:2612.13757v1 Announce Type: new Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of…",
-      "url": "https://arxiv.org/abs/2612.13757",
-      "source": "ArXiv ML",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data"
-    },
-    {
-      "id": "2026-12-10_0059",
-      "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
-      "summary": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ ob…",
-      "one_line": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide,…",
-      "one_line_kr": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide,…",
-      "url": "https://arxiv.org/abs/2612.13758",
-      "source": "ArXiv ML",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting"
-    },
-    {
-      "id": "2026-12-10_0060",
-      "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
-      "summary": "arXiv:2612.13759v1 Announce Type: new Abstract: Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed…",
-      "one_line": "arXiv:2612.13759v1 Announce Type: new Abstract: Accurate estimated time of arrival (ETA) prediction is central to…",
-      "one_line_kr": "arXiv:2612.13759v1 Announce Type: new Abstract: Accurate estimated time of arrival (ETA) prediction is central to…",
-      "url": "https://arxiv.org/abs/2612.13759",
-      "source": "ArXiv ML",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery"
-    },
-    {
-      "id": "2026-12-10_0061",
-      "title": "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting",
-      "summary": "arXiv:2612.13760v1 Announce Type: new Abstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where…",
-      "one_line": "arXiv:2612.13760v1 Announce Type: new Abstract: Probabilistic time series forecasting (PTSF) is critical for…",
-      "one_line_kr": "arXiv:2612.13760v1 Announce Type: new Abstract: Probabilistic time series forecasting (PTSF) is critical for…",
-      "url": "https://arxiv.org/abs/2612.13760",
-      "source": "ArXiv ML",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting"
-    },
-    {
-      "id": "2026-12-10_0062",
-      "title": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels",
-      "summary": "arXiv:2612.13761v1 Announce Type: new Abstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validati…",
-      "one_line": "arXiv:2612.13761v1 Announce Type: new Abstract: Deep neural networks can memorise corrupted training labels,…",
-      "one_line_kr": "arXiv:2612.13761v1 Announce Type: new Abstract: Deep neural networks can memorise corrupted training labels,…",
-      "url": "https://arxiv.org/abs/2612.13761",
-      "source": "ArXiv ML",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels"
-    },
-    {
-      "id": "2026-12-10_0063",
-      "title": "Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models",
-      "summary": "arXiv:2612.13762v1 Announce Type: new Abstract: Pfirrmann grades summarize lumbar disc degeneration in five categories. We evaluated the interpretability of a continuous score derived from sagittal T2-weighted magnetic resonance imaging and its stability under image perturbation …",
-      "one_line": "arXiv:2612.13762v1 Announce Type: new Abstract: Pfirrmann grades summarize lumbar disc degeneration in five categories.",
-      "one_line_kr": "arXiv:2612.13762v1 Announce Type: new Abstract: Pfirrmann grades summarize lumbar disc degeneration in five categories.",
-      "url": "https://arxiv.org/abs/2612.13762",
-      "source": "ArXiv ML",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models"
-    },
-    {
-      "id": "2026-12-10_0064",
-      "title": "2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling",
-      "summary": "arXiv:2612.13794v1 Announce Type: new Abstract: High-quality semantic segmentation requires not only rich semantic understanding but also precise delineation of object boundaries. While prevailing methods rely on discrete feature representations that often lead to boundary misali…",
-      "one_line": "arXiv:2612.13794v1 Announce Type: new Abstract: High-quality semantic segmentation requires not only rich semantic…",
-      "one_line_kr": "arXiv:2612.13794v1 Announce Type: new Abstract: High-quality semantic segmentation requires not only rich semantic…",
-      "url": "https://arxiv.org/abs/2612.13794",
-      "source": "ArXiv CV",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Fea"
-    },
-    {
-      "id": "2026-12-10_0065",
-      "title": "From Appearance to Motion: A Confound-Aware, Pose-Based Framework for Front-Foot No-Ball Detection in Grassroots Cricket",
-      "summary": "arXiv:2612.13816v1 Announce Type: new Abstract: Front-foot no-ball adjudication is routine in professional cricket, where multi-camera rigs and high frame rates make the call straightforward. Grassroots cricket has none of that, and the deliveries are recorded on a single phone f…",
-      "one_line": "arXiv:2612.13816v1 Announce Type: new Abstract: Front-foot no-ball adjudication is routine in professional cricket,…",
-      "one_line_kr": "arXiv:2612.13816v1 Announce Type: new Abstract: Front-foot no-ball adjudication is routine in professional cricket,…",
-      "url": "https://arxiv.org/abs/2612.13816",
-      "source": "ArXiv CV",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "From Appearance to Motion: A Confound-Aware, Pose-Based Framework for Front-Foot No-Ball Detection in Grassroots Cricket"
-    },
-    {
-      "id": "2026-12-10_0066",
-      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-      "summary": "arXiv:2612.13820v1 Announce Type: new Abstract: Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existi…",
-      "one_line": "arXiv:2612.13820v1 Announce Type: new Abstract: Vision-language models (VLMs) are increasingly used to infer human…",
-      "one_line_kr": "arXiv:2612.13820v1 Announce Type: new Abstract: Vision-language models (VLMs) are increasingly used to infer human…",
-      "url": "https://arxiv.org/abs/2612.13820",
-      "source": "ArXiv CV",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?"
-    },
-    {
-      "id": "2026-12-10_0067",
-      "title": "Cloning Atari Worlds: Learning Games in the Weights",
-      "summary": "arXiv:2612.13841v1 Announce Type: new Abstract: Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cl…",
-      "one_line": "arXiv:2612.13841v1 Announce Type: new Abstract: Can a world model clone Atari games inside its weights faithfully…",
-      "one_line_kr": "arXiv:2612.13841v1 Announce Type: new Abstract: Can a world model clone Atari games inside its weights faithfully…",
-      "url": "https://arxiv.org/abs/2612.13841",
-      "source": "ArXiv CV",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Cloning Atari Worlds: Learning Games in the Weights"
-    },
-    {
-      "id": "2026-12-10_0068",
-      "title": "CHOP: Convex Hierarchies for Optimal Partitioning",
-      "summary": "arXiv:2612.13862v1 Announce Type: new Abstract: Convex decomposition approximates a shape by a set of convex parts. Every part costs simulation computation, so simulators require an optimized part budget. Existing methods either stop at a concavity threshold or split greedily to …",
-      "one_line": "arXiv:2612.13862v1 Announce Type: new Abstract: Convex decomposition approximates a shape by a set of convex parts.",
-      "one_line_kr": "arXiv:2612.13862v1 Announce Type: new Abstract: Convex decomposition approximates a shape by a set of convex parts.",
-      "url": "https://arxiv.org/abs/2612.13862",
-      "source": "ArXiv CV",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "CHOP: Convex Hierarchies for Optimal Partitioning"
-    },
-    {
-      "id": "2026-12-10_0069",
-      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
-      "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via disti…",
-      "one_line": "We propose FineSum, a compact 8B-parameter LLM trained via disti…",
-      "one_line_kr": "We propose FineSum, a compact 8B-parameter LLM trained via disti…",
-      "url": "https://arxiv.org/abs/2612.13750",
-      "source": "ArXiv CL",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "논문",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval"
-    },
-    {
-      "id": "2026-12-10_0070",
-      "title": "Large language models' biased associations towards people with HIV",
-      "summary": "arXiv:2612.13754v1 Announce Type: new Abstract: As large language models (LLMs) are being explored for various health applications, it is important to know whether their responses contain bias toward people with HIV. We examined four LLMs in two evaluations. First, we evaluated t…",
-      "one_line": "arXiv:2612.13754v1 Announce Type: new Abstract: As large language models (LLMs) are being explored for various health…",
-      "one_line_kr": "arXiv:2612.13754v1 Announce Type: new Abstract: As large language models (LLMs) are being explored for various health…",
-      "url": "https://arxiv.org/abs/2612.13754",
-      "source": "ArXiv CL",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Large language models' biased associations towards people with HIV"
-    },
-    {
-      "id": "2026-12-10_0071",
-      "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
-      "summary": "arXiv:2612.13755v1 Announce Type: new Abstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs). Existing approaches either require predefined symbolic language…",
-      "one_line": "arXiv:2612.13755v1 Announce Type: new Abstract: Enabling agents to develop and share emergent language is a key…",
-      "one_line_kr": "arXiv:2612.13755v1 Announce Type: new Abstract: Enabling agents to develop and share emergent language is a key…",
-      "url": "https://arxiv.org/abs/2612.13755",
-      "source": "ArXiv CL",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs"
-    },
-    {
-      "id": "2026-12-10_0072",
-      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
-      "summary": "arXiv:2612.13756v1 Announce Type: new Abstract: Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw histor…",
-      "one_line": "arXiv:2612.13756v1 Announce Type: new Abstract: Memory systems for long-horizon agents expose more of the history to…",
-      "one_line_kr": "arXiv:2612.13756v1 Announce Type: new Abstract: Memory systems for long-horizon agents expose more of the history to…",
-      "url": "https://arxiv.org/abs/2612.13756",
-      "source": "ArXiv CL",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "SeaMem: Structured Evidence Access for Long-Term Agent Memory"
-    },
-    {
-      "id": "2026-12-10_0073",
-      "title": "Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models",
-      "summary": "arXiv:2612.13889v1 Announce Type: new Abstract: We investigate the proposal that mathematical concepts are largely learned through experience in the symbolic environment. This proposal has previously been investigated using relatively small corpora. Here we use the Pile, an NLP c…",
-      "one_line": "arXiv:2612.13889v1 Announce Type: new Abstract: We investigate the proposal that mathematical concepts are largely…",
-      "one_line_kr": "arXiv:2612.13889v1 Announce Type: new Abstract: We investigate the proposal that mathematical concepts are largely…",
-      "url": "https://arxiv.org/abs/2612.13889",
-      "source": "ArXiv CL",
-      "category": "논문",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-10 14:00",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models"
-    },
-    {
-      "id": "2026-12-10_0074",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former …",
-      "one_line": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI…",
-      "one_line_kr": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI…",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Tech Review",
-      "category": "비즈니스",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-09 23:54",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "A landmark report forecast AI doom by 2030. We checked if it’s on track"
-    },
-    {
-      "id": "2026-12-10_0075",
-      "title": "Fraud prevention as a catalyst for growth",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process o…",
-      "one_line": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and…",
-      "one_line_kr": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and…",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Tech Review",
-      "category": "비즈니스",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-09 23:22",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Fraud prevention as a catalyst for growth"
-    },
-    {
-      "id": "2026-12-10_0076",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "summary": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photo…",
-      "one_line": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the…",
-      "one_line_kr": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the…",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "source": "MIT Tech Review",
-      "category": "비즈니스",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-09 22:10",
-      "collect_date": "2026-12-10",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "The Download: AI maps the world, and reverse game theory"
     }
   ]
 }

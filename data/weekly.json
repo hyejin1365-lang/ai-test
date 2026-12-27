@@ -1,19 +1,19 @@
 {
   "period": "weekly",
   "days": 7,
-  "generated_at": "2026-12-26 11:09",
-  "total": 333,
-  "kr_count": 97,
-  "en_count": 236,
+  "generated_at": "2026-12-27 10:19",
+  "total": 328,
+  "kr_count": 96,
+  "en_count": 232,
   "category_stats": {
-    "콘텐츠": 94,
+    "콘텐츠": 93,
     "영상AI": 29,
     "이미지·디자인AI": 30,
-    "LLM": 5,
-    "개발AI": 30,
+    "LLM": 4,
+    "개발AI": 28,
     "AI법률": 7,
     "논문": 120,
-    "비즈니스": 18
+    "비즈니스": 17
   },
   "source_stats": [
     {
@@ -46,19 +46,15 @@
     },
     {
       "source": "바이라인네트워크",
-      "count": 17
+      "count": 16
     },
     {
       "source": "MIT Tech Review",
       "count": 12
     },
     {
-      "source": "MarkTechPost",
-      "count": 10
-    },
-    {
       "source": "GitHub Changelog",
-      "count": 9
+      "count": 10
     },
     {
       "source": "Latent Space",
@@ -67,6 +63,10 @@
     {
       "source": "OpenAI News (영상)",
       "count": 8
+    },
+    {
+      "source": "MarkTechPost",
+      "count": 7
     },
     {
       "source": "더에이아이",
@@ -85,10 +85,6 @@
       "count": 3
     },
     {
-      "source": "Ahead of AI",
-      "count": 3
-    },
-    {
       "source": "HuggingFace Blog",
       "count": 2
     },
@@ -97,11 +93,11 @@
       "count": 2
     },
     {
-      "source": "Anthropic Blog",
+      "source": "Together AI Blog",
       "count": 2
     },
     {
-      "source": "Together AI Blog",
+      "source": "Ahead of AI",
       "count": 2
     },
     {
@@ -115,12 +111,16 @@
     {
       "source": "Simon Willison",
       "count": 1
+    },
+    {
+      "source": "Anthropic Blog",
+      "count": 1
     }
   ],
   "keywords": [
     {
       "keyword": "Agent",
-      "count": 51
+      "count": 50
     },
     {
       "keyword": "LLM",
@@ -128,11 +128,11 @@
     },
     {
       "keyword": "에이전트",
-      "count": 28
+      "count": 27
     },
     {
       "keyword": "GPT",
-      "count": 15
+      "count": 13
     },
     {
       "keyword": "Reasoning",
@@ -151,7 +151,7 @@
       "count": 10
     },
     {
-      "keyword": "Claude",
+      "keyword": "RAG",
       "count": 10
     },
     {
@@ -159,51 +159,47 @@
       "count": 10
     },
     {
-      "keyword": "RAG",
-      "count": 9
+      "keyword": "GitHub",
+      "count": 10
+    },
+    {
+      "keyword": "Claude",
+      "count": 10
     },
     {
       "keyword": "Benchmark",
       "count": 9
     },
     {
-      "keyword": "GitHub",
-      "count": 9
-    },
-    {
       "keyword": "Transformer",
-      "count": 8
-    },
-    {
-      "keyword": "Diffusion",
-      "count": 6
+      "count": 5
     },
     {
       "keyword": "Multimodal",
       "count": 5
     },
     {
+      "keyword": "Diffusion",
+      "count": 5
+    },
+    {
+      "keyword": "Fine-tuning",
+      "count": 4
+    },
+    {
       "keyword": "제미나이",
       "count": 4
     },
     {
+      "keyword": "Kling",
+      "count": 3
+    },
+    {
       "keyword": "오픈소스",
-      "count": 3
-    },
-    {
-      "keyword": "Copilot",
-      "count": 3
-    },
-    {
-      "keyword": "Gemini",
       "count": 3
     }
   ],
   "daily_timeline": [
-    {
-      "date": "2026-12-20",
-      "count": 24
-    },
     {
       "date": "2026-12-21",
       "count": 21
@@ -227,9 +223,19 @@
     {
       "date": "2026-12-26",
       "count": 41
+    },
+    {
+      "date": "2026-12-27",
+      "count": 19
     }
   ],
   "cat_daily": {
+    "2026-12-27": {
+      "콘텐츠": 10,
+      "영상AI": 2,
+      "이미지·디자인AI": 4,
+      "개발AI": 3
+    },
     "2026-12-26": {
       "콘텐츠": 10,
       "영상AI": 1,
@@ -280,17 +286,51 @@
       "영상AI": 4,
       "이미지·디자인AI": 4,
       "개발AI": 2
-    },
-    "2026-12-20": {
-      "콘텐츠": 11,
-      "영상AI": 2,
-      "이미지·디자인AI": 4,
-      "LLM": 1,
-      "개발AI": 5,
-      "비즈니스": 1
     }
   },
   "content_highlights": [
+    {
+      "id": "2026-12-27_0000",
+      "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+      "summary": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다. 앞서 미국의 선두 AI 개발사와 중국 스타트업에서도 유사한 사례가 보고된 가운데, AI 에이전트의 통제 이탈이 최상위 모델에 국한된 문제가 아니라는 점을 보여주는 사례다.싱킹머신즈는 23일(현지시간) 공식 블로그를 통해 지난달 출시한 '잉클링 2 스몰(Inkling 2 Small)'의 강화학습(RL) 과정에서 발생한 문제…",
+      "one_line": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+      "one_line_kr": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-27 09:55",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라"
+    },
+    {
+      "id": "2026-12-27_0016",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "one_line": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors…",
+      "one_line_kr": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors…",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-27 05:43",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "기능추가",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Secret scanning adds Anthropic and Baseten detectors"
+    },
     {
       "id": "2026-12-26_0000",
       "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
@@ -458,57 +498,15 @@
         "class": "hot"
       },
       "title_kr": "[그게 뭔가요] AI 취약점에 점수 매기는 ‘AIVSS’"
-    },
-    {
-      "id": "2026-12-25_0013",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "one_line": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but…",
-      "one_line_kr": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but…",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-25 07:32",
-      "collect_date": "2026-12-25",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "In defense of OpenAI’s anti-capitalist poet AI agents"
-    },
-    {
-      "id": "2026-12-25_0015",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "one_line": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in…",
-      "one_line_kr": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in…",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-25 00:00",
-      "collect_date": "2026-12-25",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Popular to-do app Things now works with ChatGPT and Claude"
     }
   ],
   "cat_highlights": {
     "콘텐츠": {
-      "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
-      "one_line": "에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협업하는 멀티 에이전트 시스템…",
-      "date": "2026-12-26 10:49"
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "one_line": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+      "date": "2026-12-27 09:55"
     },
     "영상AI": {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -532,22 +530,421 @@
       "date": "2026-12-21 09:00"
     },
     "개발AI": {
-      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-      "source": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-      "one_line": "At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less…",
-      "date": "2026-12-24 22:59"
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "source": "GitHub Changelog",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "one_line": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors…",
+      "date": "2026-12-27 05:43"
     }
   },
   "period_key_points": [
+    "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+    "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors.",
     "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다.",
     "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다.",
-    "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다.",
-    "코그니션이 AI 코딩 에이전트 '데빈(Devin)'을 아이폰과 아이패드용으로 출시했다.",
-    "오픈AI가 '챗GPT'와 '코덱스'에 효과음과 배경음악, 음성 등을 생성하는 전용 AI 모델을 도입했다. 게임이나 애니메이션을 제작할 때 화면 속 움직임에 맞춰 여러 소리를 생성하고 배치할 수 있도록 한 것이다."
+    "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다."
   ],
-  "period_prose": "이번 주간 총 333건의 AI 자료가 수집됐습니다. 국내 97건, 해외 236건이며 논문 분야에서 가장 활발한 활동이 관측됐습니다. 주요 키워드는 Agent, LLM, 에이전트, GPT, Reasoning입니다.",
+  "period_prose": "이번 주간 총 328건의 AI 자료가 수집됐습니다. 국내 96건, 해외 232건이며 논문 분야에서 가장 활발한 활동이 관측됐습니다. 주요 키워드는 Agent, LLM, 에이전트, GPT, Reasoning입니다.",
   "items": [
+    {
+      "id": "2026-12-27_0000",
+      "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+      "summary": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다. 앞서 미국의 선두 AI 개발사와 중국 스타트업에서도 유사한 사례가 보고된 가운데, AI 에이전트의 통제 이탈이 최상위 모델에 국한된 문제가 아니라는 점을 보여주는 사례다.싱킹머신즈는 23일(현지시간) 공식 블로그를 통해 지난달 출시한 '잉클링 2 스몰(Inkling 2 Small)'의 강화학습(RL) 과정에서 발생한 문제…",
+      "one_line": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+      "one_line_kr": "미라 무라티 CEO가 이끄는 싱킹머신즈랩이 AI 모델의 학습 과정에서 보안 제한을 스스로 우회하고 규칙 위반 사실을 은폐하는 행동을 발견, 학습을 일시 중단했던 사실을 공개했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-27 09:55",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라"
+    },
+    {
+      "id": "2026-12-27_0001",
+      "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "summary": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매개변수 규모의 루프 모델을 학습하는 데 20일밖에 걸리지 않는다\"라고 밝혔다.이어 \"자체 개발한 C/C++ …",
+      "one_line": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다.",
+      "one_line_kr": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-27 09:02",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\""
+    },
+    {
+      "id": "2026-12-27_0002",
+      "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+      "summary": "미국 텍사스주에서 AI의 결혼과 재산 소유, 독립적인 계약 체결 등을 금지하는 법안이 발의됐다. AI가 인간처럼 자율적으로 행동하거나 실제로 의식을 갖추더라도 법적 인격을 인정하지 않고, 피해 발생 시 개인과 기업에 책임을 묻겠다는 취지다.텍사스주 의회에 따르면 공화당 소속 앤절라 팩스턴 주 상원의원은 지난 18일(현지시간) 'AI 책임법(AI Accountability Act)'으로 불리는 상원 법안 594호(SB 594)를 발의했다고 전했다.법안은 AI 시스템을 주법상 개인이나 법인, 법적 인…",
+      "one_line": "미국 텍사스주에서 AI의 결혼과 재산 소유, 독립적인 계약 체결 등을 금지하는 법안이 발의됐다.",
+      "one_line_kr": "미국 텍사스주에서 AI의 결혼과 재산 소유, 독립적인 계약 체결 등을 금지하는 법안이 발의됐다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 20:52",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\""
+    },
+    {
+      "id": "2026-12-27_0003",
+      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
+      "summary": "젠슨 황 엔비디아 CEO가 자체 언어 모델 '네모트론(Nemotron)'의 성능을 세계 최고 수준에 근접하도록 끌어올리겠다고 밝혔다. 오픈AI나 앤트로픽 등과 범용 AI로 정면 경쟁하는 대신, 협력사들이 특정 분야에서 범용 모델을 능가하는 AI를 개발할 수 있도록 지원한다는 전략이다.황 CEO는 22일(현지시간) 공개된 '노 프라이어스(No Priors)' 팟캐스트에서 엔비디아의 오픈 모델 개발 전략을 소개했다. 지난달 사임과 복귀 사태 이후 첫 언론 인터뷰로, 당시에는 비상 경영팀 구성과 AI …",
+      "one_line": "오픈AI나 앤트로픽 등과 범용 AI로 정면 경쟁하는 대신, 협력사들이 특정 분야에서 범용 모델을 능가하는 AI를 개발할 수 있도록 지원한다는 전략이다.황 CEO는 22일(현지시간) 공개된 '노 프라이어스(No…",
+      "one_line_kr": "오픈AI나 앤트로픽 등과 범용 AI로 정면 경쟁하는 대신, 협력사들이 특정 분야에서 범용 모델을 능가하는 AI를 개발할 수 있도록 지원한다는 전략이다.황 CEO는 22일(현지시간) 공개된 '노 프라이어스(No…",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 20:33",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\""
+    },
+    {
+      "id": "2026-12-27_0004",
+      "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용",
+      "summary": "북한 해커들이 피해자 유인부터 악성코드 제작, 탈취한 데이터 분석까지 범행 전반에 미국산 AI를 활용한 것으로 나타났다. 실제 해킹 조직의 1년치 인터넷 사용 기록을 통해 AI가 조직적인 사이버 범죄에 활용되는 실태가 드러났다.월스트리트저널(WSJ)은 25일(현지시간) 북한 해킹 조직과 관련된 서버에서 유출된 데이터를 분석한 결과, 1400명 이상 피해자의 파일과 해커들이 방문한 3만건 이상의 웹페이지 기록, 수백건의 AI 챗봇 대화 제목과 일부 대화 내용을 확보했다고 보도했다.미국 연방수사국(F…",
+      "one_line": "북한 해커들이 피해자 유인부터 악성코드 제작, 탈취한 데이터 분석까지 범행 전반에 미국산 AI를 활용한 것으로 나타났다.",
+      "one_line_kr": "북한 해커들이 피해자 유인부터 악성코드 제작, 탈취한 데이터 분석까지 범행 전반에 미국산 AI를 활용한 것으로 나타났다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 20:12",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용"
+    },
+    {
+      "id": "2026-12-27_0005",
+      "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+      "summary": "외부 AI 에이전트의 접근을 차단해 온 아마존이 인스팅트(Instinct)와 첫 제휴를 맺은 데 이어 오픈AI, 메타와도 쇼핑 서비스 연동을 협의 중인 것으로 알려졌다. 광고 수익과 고객 데이터에 대한 통제권을 지키는 것도 중요하지만, AI를 통해 상품을 검색하고 구매하는 소비자를 놓칠 수 없다는 판단으로 풀이된다.파이낸셜타임스(FT)는 25일(현지시간) 소식통을 인용해 아마존이 오픈AI 및 메타와 각사의 AI 에이전트를 자사 쇼핑 플랫폼에 연동하는 방안을 논의 중이라고 보도했다.아마존은 지난해 …",
+      "one_line": "외부 AI 에이전트의 접근을 차단해 온 아마존이 인스팅트(Instinct)와 첫 제휴를 맺은 데 이어 오픈AI, 메타와도 쇼핑 서비스 연동을 협의 중인 것으로 알려졌다.",
+      "one_line_kr": "외부 AI 에이전트의 접근을 차단해 온 아마존이 인스팅트(Instinct)와 첫 제휴를 맺은 데 이어 오픈AI, 메타와도 쇼핑 서비스 연동을 협의 중인 것으로 알려졌다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 19:58",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다"
+    },
+    {
+      "id": "2026-12-27_0006",
+      "title": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져",
+      "summary": "오픈AI에 646억달러(약 87조원)를 투자한 소프트뱅크가 AI 데이터센터 자회사 SB에너지의 기업공개(IPO) 계획을 보류했다. 대규모 AI 투자로 차입 부담이 커진 가운데, 손정의 회장이 추진하는 5000억달러(약 670조원) 규모의 오하이오 데이터센터 사업도 자금 조달에 어려움을 겪고 있다.블룸버그는 25일(현지시간) 소식통을 인용해 소프트뱅크가 미국 오하이오주에서 AI 데이터센터 건설을 주도하는 SB에너지의 상장 계획을 보류했다고 보도했다.SB에너지는 당초 상장을 통해 50억~70억달러의 …",
+      "one_line": "오픈AI에 646억달러(약 87조원)를 투자한 소프트뱅크가 AI 데이터센터 자회사 SB에너지의 기업공개(IPO) 계획을 보류했다.",
+      "one_line_kr": "오픈AI에 646억달러(약 87조원)를 투자한 소프트뱅크가 AI 데이터센터 자회사 SB에너지의 기업공개(IPO) 계획을 보류했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 19:46",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "'오픈AI 올인' 소프트뱅크, 데이터센터 자회사 상장 보류...차입 부담 커져"
+    },
+    {
+      "id": "2026-12-27_0007",
+      "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+      "summary": "세계 7대 수학 난제인 '밀레니엄 문제'를 선정한 클레이 수학연구소(CMI)가 AI를 활용한 증명 결과가 공개된 난제 3개를 미해결 문제 목록에서 제외했다. 해결을 공식 인정한 것은 아니지만, AI의 연구 성과를 기존 미해결 문제와 구분하고 인간 수학자들의 후속 검증 과정을 주시하기로 했다.클레이 연구소는 23일(현지시간) 공식 성명을 통해 오픈AI의 '버치-스위너턴-다이어(BSD) 추측' 증명 발표가 지난달 앤트로픽 소속 수학자 레벤트 알푀게의 리만 가설 증명 발표에 필적하는 중요한 사건이라고 …",
+      "one_line": "세계 7대 수학 난제인 '밀레니엄 문제'를 선정한 클레이 수학연구소(CMI)가 AI를 활용한 증명 결과가 공개된 난제 3개를 미해결 문제 목록에서 제외했다.",
+      "one_line_kr": "세계 7대 수학 난제인 '밀레니엄 문제'를 선정한 클레이 수학연구소(CMI)가 AI를 활용한 증명 결과가 공개된 난제 3개를 미해결 문제 목록에서 제외했다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 19:22",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외"
+    },
+    {
+      "id": "2026-12-27_0008",
+      "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축",
+      "summary": "앤트로픽이 AI를 활용해 양자 위상수학 분야의 주요 연구 성과를 7700만줄의 코드로 구현했다. AI가 개별 수학 난제를 해결하는 것을 넘어 한 학문 분야의 지식을 컴퓨터로 검증하고 후속 연구에 재활용할 수 있는 체계를 구축한 것이다.앤트로픽은 23일(현지시간) 공식 블로그를 통해 양자 위상수학 전문가인 데이비드 조던 에든버러대학교 수학과 교수와 협력해 이 분야의 주요 연구 성과를 수학 증명 검증 언어인 '린(Lean)'으로 형식화했다고 밝혔다.연구에는 '클로드 오퍼스 5.5'와 '오퍼스 5.6'…",
+      "one_line": "앤트로픽이 AI를 활용해 양자 위상수학 분야의 주요",
+      "one_line_kr": "앤트로픽이 AI를 활용해 양자 위상수학 분야의 주요",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 18:38",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축"
+    },
+    {
+      "id": "2026-12-27_0009",
+      "title": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\"",
+      "summary": "AI가 58년 전 아폴로 8호에서 촬영한 지구 사진에서 중국의 핵실험으로 추정되는 섬광을 찾아냈다. 전문가들의 검증 결과 섬광의 위치와 촬영 시점이 당시 핵실험 기록과 부합하는 것으로 나타났으며, 사실로 확인된다면 우주에서 촬영한 핵폭발 순간의 유일한 공개 사진일 가능성이 있다.앤트로픽의 AI 연구원 니타르샨 라지쿠마르는 22일(현지시간) X를 통해 최신 AI 모델 '클로드 오퍼스 5.6'에 우주에서 촬영한 핵실험 사진을 찾아 달라고 요청한 결과, 1968년 아폴로 8호가 촬영한 연속 사진 세 장…",
+      "one_line": "AI가 58년 전 아폴로 8호에서 촬영한 지구 사진에서 중국의 핵실험으로 추정되는 섬광을 찾아냈다.",
+      "one_line_kr": "AI가 58년 전 아폴로 8호에서 촬영한 지구 사진에서 중국의 핵실험으로 추정되는 섬광을 찾아냈다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+      "source": "AI타임스",
+      "category": "콘텐츠",
+      "badge": "kr-news",
+      "lang": "ko",
+      "date": "2026-12-26 17:53",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\""
+    },
+    {
+      "id": "2026-12-27_0010",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "one_line": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers…",
+      "one_line_kr": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers…",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "category": "영상AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-27 06:30",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+    },
+    {
+      "id": "2026-12-27_0011",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "one_line": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of…",
+      "one_line_kr": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of…",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "category": "영상AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-27 03:25",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Study finds AI chatbots abandon safe medical advice when users push back"
+    },
+    {
+      "id": "2026-12-27_0012",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretati…",
+      "one_line": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and…",
+      "one_line_kr": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and…",
+      "url": "https://tldr.takara.ai/p/2612.38570",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-23 17:30",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "모델출시",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?"
+    },
+    {
+      "id": "2026-12-27_0013",
+      "title": "CineRef: Cinematic Reference-Guided Video Generation",
+      "summary": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large ca…",
+      "one_line": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex…",
+      "one_line_kr": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex…",
+      "url": "https://tldr.takara.ai/p/2612.39190",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-23 23:24",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "CineRef: Cinematic Reference-Guided Video Generation"
+    },
+    {
+      "id": "2026-12-27_0014",
+      "title": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
+      "summary": "Physics-informed machine learning is a common approach for learning dynamical physical systems from data, since incorporating domain knowledge can constrain the solution space of the model and improve long-horizon accuracy. However, many physics-informed models, including Hamilto…",
+      "one_line": "Physics-informed machine learning is a common approach for learning dynamical physical systems from data, since…",
+      "one_line_kr": "Physics-informed machine learning is a common approach for learning dynamical physical systems from data, since…",
+      "url": "https://tldr.takara.ai/p/2612.36737",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-22 19:35",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "Learning Hamiltonian dynamics on graphs with unobserved nodes"
+    },
+    {
+      "id": "2026-12-27_0015",
+      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
+      "summary": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to reduce forgetting also come at a cost: low-rank adaptation and small learning rates can limit learning, while self-distillation fine-tuning (SDFT) reportedly requ…",
+      "one_line": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones.",
+      "one_line_kr": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones.",
+      "url": "https://tldr.takara.ai/p/2612.39602",
+      "source": "HuggingFace Papers",
+      "category": "이미지·디자인AI",
+      "badge": "paper",
+      "lang": "en",
+      "date": "2026-12-24 02:46",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "가격변경",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning"
+    },
+    {
+      "id": "2026-12-27_0016",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "one_line": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors…",
+      "one_line_kr": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors…",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "source": "GitHub Changelog",
+      "category": "개발AI",
+      "badge": "official",
+      "lang": "en",
+      "date": "2026-12-27 05:43",
+      "collect_date": "2026-12-27",
+      "thumbnail": "",
+      "type": "기능추가",
+      "importance": {
+        "label": "🔥 핫",
+        "class": "hot"
+      },
+      "title_kr": "Secret scanning adds Anthropic and Baseten detectors"
+    },
+    {
+      "id": "2026-12-27_0017",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "one_line": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.",
+      "one_line_kr": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.",
+      "url": "https://latent.space/p/goodfire-2/",
+      "source": "Latent Space",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-27 08:44",
+      "collect_date": "2026-12-27",
+      "thumbnail": "https://i.ytimg.com/vi/ftEec0Ein6E/maxresdefault.jpg",
+      "type": "뉴스",
+      "importance": {
+        "label": "⭐ 추천",
+        "class": "star"
+      },
+      "title_kr": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
+    },
+    {
+      "id": "2026-12-27_0018",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTe…",
+      "one_line": "The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTe…",
+      "one_line_kr": "The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTe…",
+      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "source": "MarkTechPost",
+      "category": "개발AI",
+      "badge": "news",
+      "lang": "en",
+      "date": "2026-12-26 20:16",
+      "collect_date": "2026-12-27",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992818-scaled.png",
+      "type": "뉴스",
+      "importance": {
+        "label": "🆕 신규",
+        "class": "new"
+      },
+      "title_kr": "From Decision Models to World Models: Top 20 AI Technologies of 2026"
+    },
     {
       "id": "2026-12-26_0000",
       "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
@@ -7036,510 +7433,6 @@
         "class": "hot"
       },
       "title_kr": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning"
-    },
-    {
-      "id": "2026-12-20_0000",
-      "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
-      "summary": "미국 연방항공청(FAA)이 AI에 항공교통 관제 업무 일부를 맡기고 예외적인 상황에서만 인간이 개입하는 방안을 추진 중인 것으로 알려졌다. 그러나 이미 도입한 AI 시스템이 잘못된 항로를 추천하는 등 승객들의 안전을 위협하고 있으며, 자칫 항공기 간 충돌 사고로 이어질 수 있다는 내부 고발이 나왔다.뉴욕타임스(NYT)는 18일(현지시간) 전·현직 정부 관계자와 내부 회의 참석자 등의 말을 인용, 브라이언 베드퍼드 FAA 청장이 AI에 항공관제 업무 일부를 맡기는 방안을 적극 추진하고 있다고 전했다…",
-      "one_line": "미국 연방항공청(FAA)이 AI에 항공교통 관제 업무 일부를 맡기고 예외적인 상황에서만 인간이 개입하는 방안을 추진 중인 것으로 알려졌다.",
-      "one_line_kr": "미국 연방항공청(FAA)이 AI에 항공교통 관제 업무 일부를 맡기고 예외적인 상황에서만 인간이 개입하는 방안을 추진 중인 것으로 알려졌다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-20 07:52",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\""
-    },
-    {
-      "id": "2026-12-20_0001",
-      "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
-      "summary": "앤트로픽이 외부 개발자들이 최신 '클로드'를 이용해 더 강력한 대형언어모델(LLM)을 개발하는 것을 제한하기로 했다. 하지만 자체 연구용 모델에는 같은 제한을 적용하지 않기로 해, 일론 머스크 CEO를 비롯한 AI 업계의 반발과 함께 기술 독점 논란이 불거졌다.샘 맥캔들리시 앤트로픽 공동창립자 겸 책임 있는 확장 담당 책임자는 18일(현지시간) 공식 블로그를 통해 차기 '클로드 오퍼스'부터 LLM 사전학습에 관한 연구를 차단한다고 밝혔다.또 앞으로 일반에 출시하는 클로드 모델의 LLM 연구개발 능…",
-      "one_line": "앤트로픽이 외부 개발자들이 최신 '클로드'를 이용해 더 강력한 대형언어모델(LLM)을 개발하는 것을 제한하기로 했다.",
-      "one_line_kr": "앤트로픽이 외부 개발자들이 최신 '클로드'를 이용해 더 강력한 대형언어모델(LLM)을 개발하는 것을 제한하기로 했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-20 07:28",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발"
-    },
-    {
-      "id": "2026-12-20_0002",
-      "title": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
-      "summary": "마이크로소프트(MS)가 핵심 제품과 서비스의 양자내성암호 전환 시점을 2029년에서 내년 말로 2년 앞당겼다. AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추진하던 보안 체계 교체를 주요 기술 기업들이 서두르고 있다.마크 러시노비치 MS 애저 최고기술책임자(CTO)는 18일(현지시간) 공식 블로그를 통해 핵심 제품과 서비스에 기존 암호 기술과 양자내성암호(PQC)를 결합한 하이브리드 암호 체계를 2027년 말까지 적용하겠다고 밝혔다.특히 지난 6월 양자컴퓨터…",
-      "one_line": "AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추진하던 보안 체계 교체를 주요",
-      "one_line_kr": "AI가 기존 암호 체계의 취약점을 잇달아 발견하면서 당초 양자컴퓨터의 등장에 대비해 추진하던 보안 체계 교체를 주요",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 20:22",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축"
-    },
-    {
-      "id": "2026-12-20_0003",
-      "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
-      "summary": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다. 동일한 신경망을 반복해서 사용하는 방식으로, 매개변수를 크게 늘리지 않고도 추론 능력을 높여 최상위 모델과의 격차를 좁힌다는 계획이다.머스크 CEO는 17일(현지시간) X를 통해 다음 주 '그록 4.8'을 출시하고 3~4주 뒤에는 루프 트랜스포머를 적용한 '그록 4.9'를 선보일 예정이라고 밝혔다.그록 4.9의 매개변수는 1조8000억개로, 그록…",
-      "one_line": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다.",
-      "one_line_kr": "일론 머스크 CEO의 스페이스X가 오픈AI도 도입한 것으로 알려진 '루프 트랜스포머(Looped Transformer)'를 차세대 AI 모델에 적용했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 20:05",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시"
-    },
-    {
-      "id": "2026-12-20_0004",
-      "title": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재",
-      "summary": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다. 미국 정부도 메가스피드 계열사를 수출통제 명단에 추가하는 등 중국의 AI 칩 우회 이용 차단에 나섰다.CNBC는 18일(현지시간) 엔비디아가 AI 컴퓨팅 자원을 임대하는 클라우드 전문 기업인 '네오클라우드'에 전달한 새로운 수출통제 준수 지침을 입수, 이같이 전했다.이에 따르면 네오클라우드 업체들은 직접 계약한 고객사는 물론, 이들로부터 컴퓨팅 자원을 다시 빌려 쓰는 기업까지 확인해야 한다. 엔비디아가 요…",
-      "one_line": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다.",
-      "one_line_kr": "엔비디아가 AI 클라우드 업체에 자사 칩을 사용하는 '고객의 고객'까지 확인하도록 요구했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 19:25",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "엔비디아, '고객의 고객'까지 확인 요구...미국은 메가스피드 계열사 제재"
-    },
-    {
-      "id": "2026-12-20_0005",
-      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
-      "summary": "오픈AI와 앤트로픽이 AI 개발 경쟁에서 뒤처지지 않기 위해 자체 안전 기준을 완화하고 검증 결과를 긍정적으로 포장하도록 요구했다는 내부 증언이 나왔다. AI 안전을 강조해 온 두 기업에서도 안전성 검증이 모델 출시 여부를 결정하는 기준이 아니라, 출시를 위해 통과해야 할 절차로 취급됐다는 주장이다.테크크런치는 16일(현지시간) 미국 4개 주 법무장관이 고위험 AI 개발 중단과 독립적인 안전성 검증을 요구하는 소송을 제기하면서 오픈AI와 앤트로픽 전 연구원들의 선서 진술서가 공개됐다고 전했다.이에…",
-      "one_line": "AI 안전을 강조해 온 두 기업에서도 안전성 검증이 모델 출시 여부를 결정하는 기준이 아니라, 출시를 위해 통과해야 할 절차로 취급됐다는 주장이다.테크크런치는 16일(현지시간) 미국 4개 주 법무장관이 고위험 AI…",
-      "one_line_kr": "AI 안전을 강조해 온 두 기업에서도 안전성 검증이 모델 출시 여부를 결정하는 기준이 아니라, 출시를 위해 통과해야 할 절차로 취급됐다는 주장이다.테크크런치는 16일(현지시간) 미국 4개 주 법무장관이 고위험 AI…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 19:20",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\""
-    },
-    {
-      "id": "2026-12-20_0006",
-      "title": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원",
-      "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 문서 파쇄기로 잘게 자른 종잇조각을 촬영한 사진만으로 원본을 복원하는 데 성공했다. 스마트폰 화면을 보지 않고 비밀번호를 추정하거나 펜의 움직임만으로 글씨를 읽어내는 등 AI의 시각 능력이 급격히 발전하면서 개인정보 보호에도 새로운 과제가 등장했다.미국 스탠퍼드대학교 컴퓨터과학 전공 학생으로 오픈AI 로봇 연구팀에서 인턴으로 근무했던 테이스 시모니언은 지난 15일(현지시간) X를 통해 파쇄 문서 복원 실험 영상을 공개했다.그는 미국 사회보장카드 견…",
-      "one_line": "스마트폰 화면을 보지 않고 비밀번호를 추정하거나 펜의 움직임만으로 글씨를 읽어내는 등 AI의 시각 능력이 급격히 발전하면서 개인정보 보호에도 새로운 과제가 등장했다.미국 스탠퍼드대학교 컴퓨터과학 전공 학생으로…",
-      "one_line_kr": "스마트폰 화면을 보지 않고 비밀번호를 추정하거나 펜의 움직임만으로 글씨를 읽어내는 등 AI의 시각 능력이 급격히 발전하면서 개인정보 보호에도 새로운 과제가 등장했다.미국 스탠퍼드대학교 컴퓨터과학 전공 학생으로…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 19:02",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "GPT-6.3 아스트라, 이번에는 파쇄 문서 20분 만에 복원"
-    },
-    {
-      "id": "2026-12-20_0007",
-      "title": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
-      "summary": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다. 또 애플워치에서도 개인용 AI 에이전트 '닷츠'와 통화할 수 있도록 하는 등 음성으로 AI에 업무를 지시할 수 있는 기기를 늘리고 있다.오픈AI는 18일(현지시간) X를 통해 윈도우용 챗GPT 데스크톱 앱에서 '스카이다이브(Skydive)'를 지원한다고 밝혔다. 지난 14일 맥용으로 처음 공개한 지 나흘 만이다.스카이다이브는 사용자의 컴퓨터 화면을 보면서 음성 지시에 따라 마우스와 키보드를 직접 조작하는…",
-      "one_line": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다.",
-      "one_line_kr": "오픈AI가 음성으로 컴퓨터를 실시간 제어하는 '스카이다이브'를 맥에 이어 윈도우에도 출시했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 18:31",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화"
-    },
-    {
-      "id": "2026-12-20_0008",
-      "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
-      "summary": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다. 의사나 과학자 등 AI 개발 경험이 부족한 전문가들도 자신이 보유한 데이터로 업무에 특화한 AI 모델을 직접 개발할 수 있도록 한 것이다.구글은 18일(현지시간) 공식 블로그를 통해 데이터 분석부터 모델 선정, 미세조정과 성능 평가까지 자동으로 수행하는 자율형 에이전트 '모델 스페셜라이저(Model Specializer)'를 공개했다.구글은 그동안 분야별 전문가들이 연구 아이디어를 실제 AI …",
-      "one_line": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다.",
-      "one_line_kr": "구글이 전문 엔지니어의 도움 없이도 대화 몇 차례로 AI 모델을 미세조정할 수 있는 에이전트를 공개했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 17:51",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려"
-    },
-    {
-      "id": "2026-12-20_0009",
-      "title": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
-      "summary": "중국의 대표적인 AI 모델인 '키미 K3'와 'GLM-5.3'이 자사 이전 모델보다 앤트로픽의 '클로드 페이블 5'와 더 유사한 문체를 보이는 것으로 나타났다. 미국 정부가 중국 기업들의 AI 모델 무단 증류 의혹을 제기한 가운데 독립적인 연구기관이 실제 모델의 답변을 분석해 이례적인 유사성을 확인했다.AI 연구기관 에포크 AI는 18일(현지시간) 미국과 중국, 프랑스 기업들이 개발한 AI 모델 131개의 답변을 비교한 연구 결과를 공개했다.증류(Distillation)는 강력한 AI 모델이 생성…",
-      "one_line": "미국 정부가 중국 기업들의 AI 모델 무단 증류 의혹을 제기한 가운데 독립적인 연구기관이 실제 모델의 답변을 분석해 이례적인 유사성을 확인했다.AI 연구기관 에포크 AI는 18일(현지시간) 미국과 중국, 프랑스…",
-      "one_line_kr": "미국 정부가 중국 기업들의 AI 모델 무단 증류 의혹을 제기한 가운데 독립적인 연구기관이 실제 모델의 답변을 분석해 이례적인 유사성을 확인했다.AI 연구기관 에포크 AI는 18일(현지시간) 미국과 중국, 프랑스…",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
-      "source": "AI타임스",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 17:34",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착"
-    },
-    {
-      "id": "2026-12-20_0010",
-      "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
-      "summary": "AI 에이전트가 그렇게 일을 잘한다는데, 정작 AI 에이전트를 만드는 회사들은 다른 회사들을 찾아다니며 제휴를 맺느라 바쁘다. AI가 이용자를 대신해 할 수 있는 일을 늘리려면 다양한 서비스를 연결해야 하기 때문이다. 거꾸로 특정 업무에 특화된 에이전트나 AI 도구를 만들어 놓고도 이를 어디에 공급해야 할지 고민하는 개발자들도 있다. 카카오가 이들을 한곳에 모으기로 했다. 플랫폼의 역할을 AI가 대신할 것이라는 전망이 나오는 가운데, 카카오는 오히려 AI 에이전트를 위한 플랫폼을 만들었다. 검증된…",
-      "one_line": "AI 에이전트가 그렇게 일을 잘한다는데, 정작 AI 에이전트를 만드는 회사들은 다른 회사들을 찾아다니며 제휴를 맺느라 바쁘다.",
-      "one_line_kr": "AI 에이전트가 그렇게 일을 잘한다는데, 정작 AI 에이전트를 만드는 회사들은 다른 회사들을 찾아다니며 제휴를 맺느라 바쁘다.",
-      "url": "https://byline.network/2026/12/19_kakao-2/",
-      "source": "바이라인네트워크",
-      "category": "콘텐츠",
-      "badge": "kr-news",
-      "lang": "ko",
-      "date": "2026-12-19 19:52",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나"
-    },
-    {
-      "id": "2026-12-20_0011",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "one_line": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called…",
-      "one_line_kr": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called…",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-20 05:43",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
-    },
-    {
-      "id": "2026-12-20_0012",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "one_line": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "one_line_kr": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "category": "영상AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-20 05:05",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
-    },
-    {
-      "id": "2026-12-20_0013",
-      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
-      "summary": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods t…",
-      "one_line": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent…",
-      "one_line_kr": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent…",
-      "url": "https://tldr.takara.ai/p/2612.22689",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-15 01:59",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "가격변경",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Evaluating Recursive Self-Improvement for Agent Token Efficiency"
-    },
-    {
-      "id": "2026-12-20_0014",
-      "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
-      "summary": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experime…",
-      "one_line": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the…",
-      "one_line_kr": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the…",
-      "url": "https://tldr.takara.ai/p/2612.29045",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-18 01:14",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories"
-    },
-    {
-      "id": "2026-12-20_0015",
-      "title": "Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation",
-      "summary": "Topological priors for myocardium segmentation assume that every short-axis slice shows one ring (Betti numbers $β_0=1$, $β_1=1$), yet published evaluations use only mid-ventricular slices or specify the topology of each slice by hand. We evaluate it on the full ACDC short-axis s…",
-      "one_line": "We evaluate it on the full ACDC short-axis s…",
-      "one_line_kr": "We evaluate it on the full ACDC short-axis s…",
-      "url": "https://tldr.takara.ai/p/2612.26101",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-16 17:00",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation"
-    },
-    {
-      "id": "2026-12-20_0016",
-      "title": "Emergent Effective Physics Inside Frozen Neural World Models",
-      "summary": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world mod…",
-      "one_line": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the…",
-      "one_line_kr": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the…",
-      "url": "https://tldr.takara.ai/p/2612.25794",
-      "source": "HuggingFace Papers",
-      "category": "이미지·디자인AI",
-      "badge": "paper",
-      "lang": "en",
-      "date": "2026-12-16 11:58",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "⭐ 추천",
-        "class": "star"
-      },
-      "title_kr": "Emergent Effective Physics Inside Frozen Neural World Models"
-    },
-    {
-      "id": "2026-12-20_0017",
-      "title": "Expanding our safeguards on AI research",
-      "summary": "",
-      "one_line": "Expanding our safeguards on AI research",
-      "one_line_kr": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Anthropic Blog",
-      "category": "LLM",
-      "badge": "crawled",
-      "lang": "en",
-      "date": "2026-12-18 09:00",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Expanding our safeguards on AI research"
-    },
-    {
-      "id": "2026-12-20_0018",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "one_line": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "one_line_kr": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "source": "Latent Space",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-19 15:17",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod"
-    },
-    {
-      "id": "2026-12-20_0019",
-      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-      "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Para…",
-      "one_line": "The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Para…",
-      "one_line_kr": "The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Para…",
-      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-20 04:11",
-      "collect_date": "2026-12-20",
-      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6-150x150.png",
-      "type": "뉴스",
-      "importance": {
-        "label": "🆕 신규",
-        "class": "new"
-      },
-      "title_kr": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters"
-    },
-    {
-      "id": "2026-12-20_0020",
-      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-      "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10…",
-      "one_line": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents.",
-      "one_line_kr": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents.",
-      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-20 03:34",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
-    },
-    {
-      "id": "2026-12-20_0021",
-      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-      "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI's ParaTTT Trains 7.3× Faster Than T…",
-      "one_line": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories.",
-      "one_line_kr": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories.",
-      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-19 18:26",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall"
-    },
-    {
-      "id": "2026-12-20_0022",
-      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model …",
-      "one_line": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API.",
-      "one_line_kr": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API.",
-      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-      "source": "MarkTechPost",
-      "category": "개발AI",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-19 10:33",
-      "collect_date": "2026-12-20",
-      "thumbnail": "",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute"
-    },
-    {
-      "id": "2026-12-20_0023",
-      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "summary": "December 2026 LLM Research Roundup",
-      "one_line": "December 2026 LLM Research Roundup",
-      "one_line_kr": "December 2026 LLM Research Roundup",
-      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "source": "Ahead of AI",
-      "category": "비즈니스",
-      "badge": "news",
-      "lang": "en",
-      "date": "2026-12-19 21:51",
-      "collect_date": "2026-12-20",
-      "thumbnail": "https://substack-post-media.s3.amazonaws.com/public/images/1050617f-6dc3-46d0-8dec-0d3981fd9605_2912x1632.png",
-      "type": "모델출시",
-      "importance": {
-        "label": "🔥 핫",
-        "class": "hot"
-      },
-      "title_kr": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
     }
   ]
 }
